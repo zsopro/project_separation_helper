@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "registry_name": "project_separation_helper",
+  "registry_repository": "zsopro/project_separation_helper",
+  "registry_branch": "All_project",
+  "visibility": "public",
+  "last_reviewed": "2026-12-14",
+  "projects": [
+    {
+      "project_id": "project_separation_helper",
+      "display_name": "Központi projekt- és repository-felügyelet",
+      "repository": "zsopro/project_separation_helper",
+      "working_branches": ["All_project"],
+      "status": "active",
+      "verification": "repository found through connected GitHub integration; All_project branch confirmed"
+    },
+    {
+      "project_id": "stl_generators",
+      "display_name": "STL Generators",
+      "repository": "zsopro/stl_generators",
+      "working_branches": ["feature/multicolor-3mf"],
+      "status": "registered",
+      "verification": "repository and branch are recorded from prior project context; re-check live GitHub state before every write"
+    },
+    {
+      "project_id": "litofan_es_dombor",
+      "display_name": "Litofán és dombormű",
+      "repository": "zsopro/litofan_es_dombor",
+      "working_branches": [],
+      "status": "registered_relationship_to_stl_generators_to_confirm",
+      "verification": "repository recorded from prior project context; re-check live GitHub state before every write"
+    }
+  ]
+}
