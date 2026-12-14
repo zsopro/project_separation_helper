@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "policy_version": "1.0",
+  "default_action_on_mismatch": "block_write_and_request_clarification",
+  "require_explicit_repository": true,
+  "require_explicit_branch_for_writes": true,
+  "require_project_registry_match": true,
+  "require_target_path_check": true,
+  "fetch_latest_file_before_update": true,
+  "cross_repository_write": "prohibited_without_explicit_user_approval",
+  "cross_project_file_transfer": "requires_source_review_and_explicit_approval",
+  "protected_operations_requiring_separate_approval": [
+    "delete_file",
+    "delete_branch",
+    "delete_repository",
+    "force_push",
+    "rewrite_history",
+    "merge_into_stable_branch",
+    "move_or_rename_repository"
+  ],
+  "secrets_policy": {
+    "commit_credentials": false,
+    "commit_api_tokens": false,
+    "commit_private_keys": false,
+    "commit_session_cookies": false,
+    "commit_personal_or_confidential_data": false
+  },
+  "public_repository_policy": {
+    "treat_all_content_as_public": true,
+    "allow_non_sensitive_project_metadata": true,
+    "allow_credentials_or_private_data": false
+  },
+  "pre_write_checks": [
+    "project_id",
+    "repository_full_name",
+    "target_branch",
+    "target_path",
+    "current_file_state",
+    "operation_scope",
+    "approval_if_high_impact"
+  ],
+  "important_limitations": [
+    "This configuration is policy data and does not technically sandbox GitHub access.",
+    "Actual access control depends on GitHub permissions, app installation scope, credentials, and available branch protection or rulesets.",
+    "Never claim branch protection or repository isolation is active unless it has been verified in GitHub."
+  ]
+}
