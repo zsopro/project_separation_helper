@@ -31,3 +31,14 @@
 - A QAE státusza dokumentációs-only; a mappában jelenleg három dokumentációs fájl van, implementációs forrás nincs.
 - A M06/M07 CI futások az előző ellenőrzött forráscommiton zöldek; M06 valós fotós és böngészős elfogadás, M07 teljes böngészős és SVG round-trip elfogadás továbbra is nyitott.
 - A registry validátora kiterjesztve ellenőrzi az egyedi azonosítókat, a modulazonosítók létezését, a besorolási bizonyítékot és a függőségi/újrafelhasználási hivatkozások érvényességét.
+
+
+## 2026-12-15 – 1.3 Generátor- és Kulcstartó modulhatárok
+
+- A STL Generators branch új, élő HEAD-je: `f677f383371752f6117e37d70fe3ff2bde7cf184`; a 352 fájlos inventory és a modulnyilvántartás ehhez a forrásállapothoz frissült.
+- Új modulazonosítók: `MOD-STLG-RELIEF-GENERATORS` és `MOD-STLG-KEYCHAIN`; a modulregiszter 15 területet tartalmaz.
+- A Litofán/Dombormű modell- és Inspector-fájlok külön generátormodulokként lettek besorolva; a közös builder és UI segédek nem lettek másolatként kezelve.
+- A Kulcstartó külön modulazonosítót kapott; a betűkatalógus, OpenType geometria, közös előzmény, asset adapter és Export Manager kapcsolatai rögzítve.
+- A statikus importgráf 90 közvetlen kapcsolatot, az újrafelhasználási nyilvántartás 12 bizonyított kapcsolatot tartalmaz.
+- 208 fájl kapott dokumentált vagy importtal igazolt modul-hozzárendelést; 144 fájl továbbra is felülvizsgálatra vár.
+- A fájltérkép kiegészült a generátormodulok és a Kulcstartó felelősségi határaival.
