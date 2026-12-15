@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "cf498165a60e5af64be1d6cb33878a1313726ac6",
+  "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
   "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
   "modules": [
     {
@@ -21,7 +21,7 @@
     {
       "module_id": "MOD-STLG-M06",
       "name": "Image Analysis",
-      "status": "implemented_ci_green_browser_acceptance_pending",
+      "status": "code_complete_browser_and_real_photo_acceptance_pending",
       "source_documents": [
         "M06 Image Analysis.md"
       ],
@@ -30,7 +30,7 @@
     {
       "module_id": "MOD-STLG-M07",
       "name": "Vector Engine",
-      "status": "in_progress",
+      "status": "in_progress_current_ci_green_full_acceptance_pending",
       "source_documents": [
         "M07 Vector Engine.md"
       ],
@@ -57,7 +57,7 @@
     {
       "module_id": "MOD-STLG-LASER-VECTOR",
       "name": "Laser Vector Editor",
-      "status": "in_progress",
+      "status": "implemented_acceptance_pending",
       "source_documents": [
         "fajlterkep.md",
         "M07 Vector Engine.md"
@@ -67,7 +67,7 @@
     {
       "module_id": "MOD-STLG-LASER-IMAGE-WIZARD",
       "name": "Laser Raster Image Wizard",
-      "status": "inventory_identified",
+      "status": "implemented_initial_png_workflow",
       "source_documents": [
         "fajlterkep.md"
       ],
@@ -76,7 +76,7 @@
     {
       "module_id": "MOD-STLG-PARAMETRIC-3D",
       "name": "Parametric 3D Studio",
-      "status": "inventory_identified",
+      "status": "implemented_initial_studio",
       "source_documents": [
         "parametric-3d-studio/fajlterkep.md",
         "parametric-3d-studio/projekt_leirat.md"
@@ -86,7 +86,7 @@
     {
       "module_id": "MOD-STLG-PORTRAIT-RELIEF",
       "name": "Portrait Relief Studio",
-      "status": "inventory_identified",
+      "status": "implemented_m1_m2",
       "source_documents": [
         "portrait-relief-studio/fajlterkep.md",
         "portrait-relief-studio/projekt leirat.md"
@@ -96,7 +96,7 @@
     {
       "module_id": "MOD-STLG-QAE",
       "name": "Quality Assessment Engine",
-      "status": "inventory_identified",
+      "status": "documentation_only_no_source_implementation",
       "source_documents": [
         "quality_assessment_engine/fajlterkep.md",
         "quality_assessment_engine/projekt leirat.md"
@@ -106,11 +106,38 @@
     {
       "module_id": "MOD-STLG-MESH-REPAIR",
       "name": "Mesh Repair",
-      "status": "inventory_identified",
+      "status": "legacy_repair_and_intelligent_subsystem_in_progress",
       "source_documents": [
         "fajlterkep.md"
       ],
       "notes": "A hálójavítási terület; pontos belső határ és fájl-hozzárendelés külön vizsgálandó."
+    },
+    {
+      "module_id": "MOD-STLG-SHARED-PLATFORM",
+      "name": "Shared Platform Services",
+      "status": "implemented_shared_services",
+      "source_documents": [
+        "fajlterkep.md",
+        "parametric-3d-studio/fajlterkep.md",
+        "portrait-relief-studio/fajlterkep.md"
+      ],
+      "notes": "Közös asset-szerződés, export, projektadattár, viewport, Studio Core, műveleti visszajelzés és platform UI szolgáltatások. Fájl-hozzárendelés csak dokumentált közös szolgáltatásokra történt."
+    },
+    {
+      "module_id": "MOD-STLG-IMPORT-WORKSPACE",
+      "name": "Mesh Import Workspace",
+      "status": "implemented_browser_acceptance_pending",
+      "source_documents": [
+        "fajlterkep.md"
+      ],
+      "notes": "Import oldal, fájlbetöltés, mesh adapterek, előnézet és javítási integráció."
     }
-  ]
+  ],
+  "classification_method": "explicit_file_map_and_source_import_review",
+  "classification_summary": {
+    "total_files": 352,
+    "classified_files": 146,
+    "unclassified_files": 206,
+    "rule": "Only files explicitly named in the maintained file maps or directly verified by source imports are assigned. origin_project_id remains null pending provenance review."
+  }
 }
