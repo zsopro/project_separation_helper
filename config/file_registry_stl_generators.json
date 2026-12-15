@@ -5749,7 +5749,7 @@
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
-      "file_id": "FILE-STLG-000297",
+      "file_id": "FILE-STLG-000352",
       "repository_project_id": "stl_generators",
       "identity_project_id": "PRJ-STLG",
       "repository": "zsopro/stl_generators",
