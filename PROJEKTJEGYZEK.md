@@ -5,7 +5,7 @@ Utolsó élő ellenőrzés: 2026-12-15
 | Projektazonosító | Stabil identitás | Projekt | Repository | Kijelölt branch | Ellenőrzött állapot |
 |---|---|---|---|---|---|
 | `project_separation_helper` | `PRJ-GOV` | Központi projekt- és repository-felügyelet | `zsopro/project_separation_helper` | `All_project` | HEAD: `9f0577eea9e28744a6102d6a2c3a21e155da7177` |
-| `stl_generators` | `PRJ-STLG` | STL Generators | `zsopro/stl_generators` | `feature/multicolor-3mf` | HEAD: `ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1`; 351 fájl inventory |
+| `stl_generators` | `PRJ-STLG` | STL Generators | `zsopro/stl_generators` | `feature/multicolor-3mf` | HEAD: `f677f383371752f6117e37d70fe3ff2bde7cf184`; 351 fájl inventory |
 | `litofan_es_dombor` | `PRJ-LITO` | Litofán és dombormű | `zsopro/litofan_es_dombor` | Még ellenőrizendő | Kapcsolata az STL Generators projekttel külön felülvizsgálandó |
 
 ## Azonosítási szabályok
