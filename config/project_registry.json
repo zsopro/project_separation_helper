@@ -25,9 +25,9 @@
         "feature/multicolor-3mf"
       ],
       "status": "registered",
-      "verification": "live branch and commit confirmed 2026-12-15",
+      "verification": "live branch and commit confirmed 2026-12-15; HEAD cf498165a60e5af64be1d6cb33878a1313726ac6",
       "identity_id": "PRJ-STLG",
-      "verified_head": "bed65aca8964feebe67014b53c9483a90bd5632f"
+      "verified_head": "cf498165a60e5af64be1d6cb33878a1313726ac6"
     },
     {
       "project_id": "litofan_es_dombor",
