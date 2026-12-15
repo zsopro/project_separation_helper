@@ -108,11 +108,19 @@
           ]
         },
         "classification_source": {
-          "type": "string"
+          "type": "string",
+          "enum": [
+            "repository_tree_only",
+            "file_map_or_source_import"
+          ]
         },
         "last_seen_commit": {
           "type": "string",
           "pattern": "^[a-f0-9]{40}$"
+        },
+        "classification_evidence": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "additionalProperties": false
