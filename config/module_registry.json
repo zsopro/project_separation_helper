@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+  "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
   "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
   "modules": [
     {
@@ -131,13 +131,33 @@
         "fajlterkep.md"
       ],
       "notes": "Import oldal, fájlbetöltés, mesh adapterek, előnézet és javítási integráció."
+    },
+    {
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
+      "name": "Lithophane and Emboss Generators",
+      "status": "implemented_modular_model_and_inspector",
+      "source_documents": [
+        "fajlterkep.md",
+        "tests/generator-modules.test.js"
+      ],
+      "notes": "Litofán és Dombormű modell/Inspector modulok külön regiszterrel, a meglévő közös geometriai builder és UI segédek újrafelhasználásával."
+    },
+    {
+      "module_id": "MOD-STLG-KEYCHAIN",
+      "name": "Keychain Generator",
+      "status": "implemented_browser_acceptance_pending",
+      "source_documents": [
+        "fajlterkep.md",
+        "tests/font-system.test.js"
+      ],
+      "notes": "Önálló kulcstartó szerkesztő, közös font katalógussal/geometry modullal és közös asset/export szolgáltatásokkal."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
   "classification_summary": {
     "total_files": 352,
-    "classified_files": 146,
-    "unclassified_files": 206,
+    "classified_files": 208,
+    "unclassified_files": 144,
     "rule": "Only files explicitly named in the maintained file maps or directly verified by source imports are assigned. origin_project_id remains null pending provenance review."
   }
 }
