@@ -1,12 +1,115 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "registry_type": "reuse_registry",
   "repository_project_id": "stl_generators",
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_scanned_commit": "bed65aca8964feebe67014b53c9483a90bd5632f",
-  "scan_status": "not_yet_scanned",
-  "relationships": [],
-  "notes": "A kód- és modul-újrafelhasználási kapcsolatok nincsenek még felmérve. Az üres lista nem bizonyítja az újrafelhasználás hiányát."
+  "last_scanned_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+  "scan_status": "partial_verified_reuse_scan",
+  "relationships": [
+    {
+      "reuse_id": "REUSE-STLG-0001",
+      "provider_file": "js/image/imagePipeline.js",
+      "consumer_files": [
+        "js/vector/editor.js",
+        "js/laserImageWizard.js"
+      ],
+      "reuse_kind": "shared_image_processing_pipeline",
+      "verification": "direct_static_imports_and_file_map",
+      "evidence": [
+        "js/vector/editor.js:9",
+        "js/laserImageWizard.js:1"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0002",
+      "provider_file": "js/vector/compoundPathValidator.js",
+      "consumer_files": [
+        "js/imageAnalysisVectorAdapter.js",
+        "js/vector/engine.js",
+        "js/vector/compoundPathGeometry.js",
+        "js/vector/polygonBoolean.js"
+      ],
+      "reuse_kind": "shared_topology_validation",
+      "verification": "direct_static_imports_and_m06_m07_docs",
+      "evidence": [
+        "js/imageAnalysisVectorAdapter.js:2",
+        "js/vector/engine.js:12",
+        "js/vector/compoundPathGeometry.js:7",
+        "js/vector/polygonBoolean.js:7"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0003",
+      "provider_file": "js/genericAssetCore.js",
+      "consumer_files": [
+        "js/parametric3d/assetAdapter.js",
+        "js/studioAssetAdapters.js",
+        "js/exportManager.js",
+        "js/threeViewport.js"
+      ],
+      "reuse_kind": "shared_generic_asset_contract",
+      "verification": "direct_static_imports_and_parametric_file_map",
+      "evidence": [
+        "js/parametric3d/assetAdapter.js:3",
+        "js/studioAssetAdapters.js:6",
+        "js/exportManager.js:8",
+        "js/threeViewport.js:11"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0004",
+      "provider_file": "js/studioCore.js",
+      "consumer_files": [
+        "js/studioAssetAdapters.js",
+        "js/threeViewport.js"
+      ],
+      "reuse_kind": "shared_3d_generator_geometry_core",
+      "verification": "direct_static_imports",
+      "evidence": [
+        "js/studioAssetAdapters.js:5",
+        "js/threeViewport.js:10"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0005",
+      "provider_file": "js/projectRepository.js",
+      "consumer_files": [
+        "js/parametric3d/studioBootstrap.js"
+      ],
+      "reuse_kind": "shared_indexeddb_project_storage",
+      "verification": "direct_static_import_and_parametric_file_map",
+      "evidence": [
+        "js/parametric3d/studioBootstrap.js:4"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0006",
+      "provider_file": "js/exportManager.js",
+      "consumer_files": [
+        "js/exportManagerUI.js"
+      ],
+      "reuse_kind": "shared_export_registry_and_dispatch",
+      "verification": "direct_static_import",
+      "evidence": [
+        "js/exportManagerUI.js:2"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0007",
+      "provider_file": "portrait-relief-studio/core/portraitImageEngine.js",
+      "consumer_files": [
+        "portrait-relief-studio/core/portraitImageWorker.js",
+        "portrait-relief-studio/core/portraitImageWorkerClient.js"
+      ],
+      "reuse_kind": "shared_worker_and_fallback_processing_core",
+      "verification": "direct_static_imports",
+      "evidence": [
+        "portrait-relief-studio/core/portraitImageWorker.js:1",
+        "portrait-relief-studio/core/portraitImageWorkerClient.js:1"
+      ]
+    }
+  ],
+  "notes": "Csak közvetlen importtal vagy a fájltérképpel alátámasztott újrafelhasználási kapcsolatok kerültek be. A dokumentált, de még nem bekötött újrafelhasználási lehetőségek külön későbbi státuszt kapjanak."
 }
