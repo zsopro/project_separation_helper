@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "registry_type": "dependency_registry",
+  "repository_project_id": "stl_generators",
+  "identity_project_id": "PRJ-STLG",
+  "repository": "zsopro/stl_generators",
+  "branch": "feature/multicolor-3mf",
+  "last_scanned_commit": "bed65aca8964feebe67014b53c9483a90bd5632f",
+  "scan_status": "not_yet_scanned",
+  "relationships": [],
+  "notes": "A függőségi gráf nincs még teljesen feltérképezve. Ne tekintsük az üres listát annak bizonyítékaként, hogy nincsenek függőségek."
+}

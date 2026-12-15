@@ -4,39 +4,53 @@ A központi projekt- és repository-elkülönítési nyilvántartás.
 
 ## Cél
 
-A különálló fejlesztési projektek, GitHub-repository-k, branchek, dokumentációk és módosítások összekeveredésének megelőzése. Ez a repository közös irányítási és szabályozási központ; nem helyettesíti a GitHub jogosultsági és branch-védelmi beállításait.
+A különálló fejlesztési projektek, repository-k, branchek és modulok összekeveredésének megelőzése. A repository a szabályozás, az azonosítók, a fájlinventory és a projektek közötti kapcsolatok központja; nem tárolja az STL Generators alkalmazáskódját.
 
 ## Munkaterület
 
-- **Repository:** `zsopro/project_separation_helper`
-- **Kezelt branch:** `All_project`
-- **Láthatóság:** public (a tulajdonos költségkorlátja miatt)
-- **Alapelv:** a központi szabályzat nyilvános, titkokat és bizalmas adatokat nem tartalmaz.
+- Repository: `zsopro/project_separation_helper`
+- Kijelölt branch: `All_project`
+- Láthatóság: public; minden tartalom nyilvánosként kezelendő.
+- A központi szabályzat nem helyettesíti a GitHub jogosultsági és branch-védelmi beállításait.
 
-## Dokumentumok
+## Dokumentumok és nyilvántartások
 
-| Fájl | Rendeltetés |
+| Útvonal | Rendeltetés |
 |---|---|
-| `REPOSITORY_KEZELESI_SZABALYZAT.md` | Kötelező projekt- és repository-kezelési szabályok |
+| `REPOSITORY_KEZELESI_SZABALYZAT.md` | Kötelező repository- és branch-kezelési szabályok |
+| `BIZTONSAGI_PROTOKOLL.md` | Művelet előtti ellenőrzés és adatbiztonság |
 | `PROJEKTJEGYZEK.md` | Ember által olvasható projektregiszter |
-| `BIZTONSAGI_PROTOKOLL.md` | Módosítás előtti ellenőrzés és adatbiztonság |
-| `MODOSITASI_NAPLO.md` | A központi szabályzat változásainak naplója |
-| `config/project_registry.json` | Géppel feldolgozható projektregiszter |
-| `config/repository_rules.json` | Géppel feldolgozható ellenőrzési szabályok |
+| `MODOSITASI_NAPLO.md` | Központi változásnapló |
+| `config/project_registry.json` | Stabil projektidentitások és repository-k |
+| `config/repository_rules.json` | Géppel olvasható műveleti szabályok |
+| `config/module_registry.json` | Modulazonosítók és dokumentált státuszok |
+| `config/file_registry_stl_generators.json` | STL Generators fájlinventory |
+| `config/dependency_registry.json` | Függőségi kapcsolatok felmérési állapota |
+| `config/reuse_registry.json` | Újrafelhasználási kapcsolatok felmérési állapota |
+| `config/registry_schema.json` | Fájlrekord JSON Schema |
+| `docs/IDENTITY_AND_TRACEABILITY_STANDARD.md` | Azonosító- és migrációs szabvány |
+| `docs/REGISTRY_MIGRATION_STATUS.md` | Leltár és migrációs munkafázisok |
+| `tools/validate-registry.mjs` | Függőségmentes strukturális ellenőrző |
 
-## Alapszabályok
+## Azonosítási modell
 
-1. Minden projektnek egyértelmű, név szerinti repository-hozzárendelése van.
-2. Minden írási művelet előtt ellenőrizni kell a repositoryt, a branchet és a célfájlt.
-3. Másik projekt repositoryjába tilos a folyamatban lévő projekt feladatából automatikusan írni.
-4. A projektek közötti fájl- vagy kódátvitel külön, dokumentált döntést és céloldali ellenőrzést igényel.
-5. A központi nyilvántartás nem tárol hitelesítő adatot, tokent vagy titkot.
-6. A bizonytalan repository- vagy branch-azonosítás esetén az írási műveletet meg kell állítani.
+- `project_id`: meglévő belső projektkulcs; visszamenőleges kompatibilitás miatt megmarad.
+- `identity_id`: stabil, emberileg olvasható projektazonosító (`PRJ-*`).
+- `module_id`: modulazonosító (`MOD-*`).
+- `file_id`: leltári fájlazonosító (`FILE-*`).
 
-## Fontos korlát
+A repositoryban való jelenlegi elhelyezkedés nem azonos a fájl eredetével. Az ismeretlen eredet, modul-hozzárendelés és reuse állapot nem található ki.
 
-A szabályzat és a JSON-fájlok önmagukban nem kényszerítik ki a GitHubon a hozzáférési korlátozásokat. A tényleges védelmet GitHub-jogosultságokkal, branch protection/ruleset beállításokkal, ellenőrzött automatizálással és körültekintő munkafolyamattal kell kiegészíteni.
+## Ellenőrzés
 
-## Módosítás
+Node.js 18 vagy újabb környezetben:
 
-A központi szabályzat módosításakor frissítsd a kapcsolódó JSON-konfigurációt és a módosítási naplót is. A változtatásokat kis, áttekinthető commitokban rögzítsd.
+```bash
+node tools/validate-registry.mjs
+```
+
+A validátor strukturális és konzisztencia-ellenőrzéseket végez, nem helyettesíti a teljes JSON Schema-validátort, az importgráf-auditot vagy a runtime teszteket.
+
+## Végleges telepítési irány
+
+A GitHub a fejlesztési időszak repository-forrása. A végleges weboldal és minden runtime kód a saját tárhelyen fut; az éles alkalmazásnak nem kell GitHub API-kapcsolat. A migrációkor a két projekt külön modulhatárokkal és közös belső azonosítókkal integrálható, a repositoryk összeolvasztása nélkül is.

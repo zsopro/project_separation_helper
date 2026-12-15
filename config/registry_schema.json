@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/zsopro/project_separation_helper/blob/All_project/config/registry_schema.json",
+  "title": "Project Separation Registry Schema",
+  "type": "object",
+  "definitions": {
+    "fileRecord": {
+      "type": "object",
+      "required": [
+        "file_id",
+        "repository_project_id",
+        "identity_project_id",
+        "repository",
+        "branch",
+        "path",
+        "git_blob_sha",
+        "file_type",
+        "module_id",
+        "origin_project_id",
+        "origin_status",
+        "module_status",
+        "reuse_status",
+        "inventory_status",
+        "classification_source",
+        "last_seen_commit"
+      ],
+      "properties": {
+        "file_id": {
+          "type": "string",
+          "pattern": "^FILE-[A-Z0-9-]+$"
+        },
+        "repository_project_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identity_project_id": {
+          "type": "string",
+          "pattern": "^PRJ-[A-Z0-9-]+$"
+        },
+        "repository": {
+          "type": "string",
+          "pattern": "^[^/]+/[^/]+$"
+        },
+        "branch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "not": {
+            "pattern": "^/"
+          }
+        },
+        "git_blob_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "git_mode": {
+          "type": "string"
+        },
+        "file_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "module_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin_project_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin_status": {
+          "enum": [
+            "needs_review",
+            "verified",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "module_status": {
+          "enum": [
+            "needs_review",
+            "verified",
+            "not_applicable"
+          ]
+        },
+        "reuse_status": {
+          "enum": [
+            "not_assessed",
+            "reused",
+            "shared",
+            "not_reused",
+            "needs_review"
+          ]
+        },
+        "inventory_status": {
+          "enum": [
+            "indexed_unclassified",
+            "classified",
+            "verified",
+            "retired"
+          ]
+        },
+        "classification_source": {
+          "type": "string"
+        },
+        "last_seen_commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

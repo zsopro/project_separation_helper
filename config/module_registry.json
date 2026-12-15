@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "registry_type": "module_registry",
+  "repository_project_id": "stl_generators",
+  "identity_project_id": "PRJ-STLG",
+  "repository": "zsopro/stl_generators",
+  "branch": "feature/multicolor-3mf",
+  "last_seen_commit": "bed65aca8964feebe67014b53c9483a90bd5632f",
+  "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
+  "modules": [
+    {
+      "module_id": "MOD-STLG-M05",
+      "name": "Raszterkép-előkészítés",
+      "status": "implemented_with_acceptance_gaps",
+      "source_documents": [
+        "fajlterkep.md",
+        "M06 Image Analysis.md"
+      ],
+      "notes": "A meglévő pipeline és az M06 bemeneti előkészítésének kapcsolata; teljes lézeres integráció és valós képes acceptance még ellenőrzendő."
+    },
+    {
+      "module_id": "MOD-STLG-M06",
+      "name": "Image Analysis",
+      "status": "implemented_ci_green_browser_acceptance_pending",
+      "source_documents": [
+        "M06 Image Analysis.md"
+      ],
+      "notes": "Dokumentált M06.2–M06.14 megvalósítás; valós képes és böngészős elfogadási teszt még szükséges."
+    },
+    {
+      "module_id": "MOD-STLG-M07",
+      "name": "Vector Engine",
+      "status": "in_progress",
+      "source_documents": [
+        "M07 Vector Engine.md"
+      ],
+      "notes": "A dokumentáció szerint a motor több almodulja megvalósult; Boolean backend, teljes editor lifecycle, SVG round-trip és acceptance feladatok nyitottak."
+    },
+    {
+      "module_id": "MOD-STLG-M08",
+      "name": "Geometry Integration",
+      "status": "specified_not_started",
+      "source_documents": [
+        "M08 Geometry Integration.md"
+      ],
+      "notes": "Specifikáció; belépési feltétele az M07 lezárása."
+    },
+    {
+      "module_id": "MOD-STLG-M09",
+      "name": "Unified Manufacturing Pipeline",
+      "status": "specified_not_started",
+      "source_documents": [
+        "M09 Unified Manufacturing Pipeline.md"
+      ],
+      "notes": "Specifikáció; az M08 stabil lezárása után indulhat."
+    },
+    {
+      "module_id": "MOD-STLG-LASER-VECTOR",
+      "name": "Laser Vector Editor",
+      "status": "in_progress",
+      "source_documents": [
+        "fajlterkep.md",
+        "M07 Vector Engine.md"
+      ],
+      "notes": "A meglévő lézeres vektorszerkesztő; az M07 Engine-integráció fokozatos."
+    },
+    {
+      "module_id": "MOD-STLG-LASER-IMAGE-WIZARD",
+      "name": "Laser Raster Image Wizard",
+      "status": "inventory_identified",
+      "source_documents": [
+        "fajlterkep.md"
+      ],
+      "notes": "A fájltérképben azonosított képfeldolgozó munkafolyamat; részletes modulbesorolás szükséges."
+    },
+    {
+      "module_id": "MOD-STLG-PARAMETRIC-3D",
+      "name": "Parametric 3D Studio",
+      "status": "inventory_identified",
+      "source_documents": [
+        "parametric-3d-studio/fajlterkep.md",
+        "parametric-3d-studio/projekt_leirat.md"
+      ],
+      "notes": "Külön alprojekt-térképpel és leirattal dokumentált terület."
+    },
+    {
+      "module_id": "MOD-STLG-PORTRAIT-RELIEF",
+      "name": "Portrait Relief Studio",
+      "status": "inventory_identified",
+      "source_documents": [
+        "portrait-relief-studio/fajlterkep.md",
+        "portrait-relief-studio/projekt leirat.md"
+      ],
+      "notes": "Külön alprojekt-térképpel és leirattal dokumentált terület."
+    },
+    {
+      "module_id": "MOD-STLG-QAE",
+      "name": "Quality Assessment Engine",
+      "status": "inventory_identified",
+      "source_documents": [
+        "quality_assessment_engine/fajlterkep.md",
+        "quality_assessment_engine/projekt leirat.md"
+      ],
+      "notes": "Külön mappával, fájltérképpel és projektdokumentációval rendelkező motor."
+    },
+    {
+      "module_id": "MOD-STLG-MESH-REPAIR",
+      "name": "Mesh Repair",
+      "status": "inventory_identified",
+      "source_documents": [
+        "fajlterkep.md"
+      ],
+      "notes": "A hálójavítási terület; pontos belső határ és fájl-hozzárendelés külön vizsgálandó."
+    }
+  ]
+}

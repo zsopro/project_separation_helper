@@ -1,76 +1,57 @@
 # Repository-kezelési szabályzat
 
-Verzió: 1.0  
+Verzió: 1.1  
 Hatály: minden, a projektjegyzékben regisztrált fejlesztési projekt.
 
-## 1. Alapfogalmak
+## 1. Kötelező projektazonosítás
 
-- **Projekt:** önálló célokkal, fejlesztési tervvel és dokumentációval rendelkező munkaegység.
-- **Repository:** a projekt forrásainak és verziótörténetének elsődleges Git-tárolója.
-- **Aktív projekt:** az a projekt, amelynek feladatán éppen dolgozunk.
-- **Engedélyezett branch:** az adott művelethez a projektregiszterben vagy az aktuális, kifejezett felhasználói utasításban rögzített branch.
-- **Központi repository:** `zsopro/project_separation_helper`, központi szabályzatokkal és nyilvántartással.
+Minden GitHub-olvasás vagy -írás előtt azonosítani kell a projektet, a repository teljes nevét, a célbranchet, a művelet típusát és a pontos fájlútvonalat. Ha bármelyik adat hiányzik, ellentmondásos vagy nem ellenőrizhető, írás nem végezhető.
 
-## 2. Kötelező projektazonosítás
+## 2. Repository- és branch-határok
 
-Minden GitHub-olvasás vagy -írás előtt azonosítani kell:
+- Egy projekt fejlesztése csak a projektregiszterben kijelölt repositoryban és branch-en végezhető.
+- Minden írás explicit branch célzással történik; default branchre automatikus írás tilos.
+- Másik projekt repositoryjába kódot másolni csak dokumentált eredet-, licenc-, függőség- és kompatibilitásvizsgálat után, külön jóváhagyással lehet.
+- A jelenlegi kijelölt fejlesztési célok: `stl_generators` → `feature/multicolor-3mf`; `project_separation_helper` → `All_project`.
+- A branch nevét és HEAD commitját minden munkamenetben élőben ellenőrizni kell.
 
-1. a projekt egyedi azonosítóját;
-2. a repository teljes nevét (`owner/repository`);
-3. a célbranchet;
-4. a művelet típusát (olvasás, létrehozás, módosítás, törlés, merge);
-5. a pontos fájlútvonalat vagy érintett erőforrást.
+## 3. Módosítási munkafolyamat
 
-Ha bármelyik adat hiányzik, ellentmondásos vagy nem ellenőrizhető, írási művelet nem végezhető. Ilyenkor pontosítást kell kérni.
+1. Projektazonosító, repository és branch ellenőrzése.
+2. HEAD és célfájl aktuális állapotának ellenőrzése.
+3. A fájltérkép és az érintett modulhatárok vizsgálata.
+4. Csak a szükséges fájlok módosítása.
+5. JSON/forráskód-validáció és releváns tesztek futtatása.
+6. Commit a kijelölt branchre, elvárt HEAD SHA-val védett ref-frissítéssel, ahol támogatott.
+7. Az eredmény, commit és tesztkorlátok jelentése.
 
-## 3. Repository-határok
+## 4. Azonosítók és eredet
 
-- Egy projekt feladata csak a hozzá rendelt repositoryban végezhető.
-- Másik projekt repositoryjába nem szabad kényelmi okból, automatikusan vagy hallgatólagosan átmásolni fájlokat.
-- Közös könyvtár, modul vagy kód átvétele előtt ellenőrizni kell a forrás licencét, függőségeit és a célprojekt kompatibilitását.
-- Projektek összevonása, szétválasztása vagy repository-váltása csak kifejezett döntés és nyilvántartás-frissítés után történhet.
-- Az azonos vagy hasonló fájlnevek nem bizonyítják, hogy két fájl ugyanahhoz a projekthez tartozik.
+- `project_id` meglévő kulcs; nem írható át pusztán az új identitásrendszer miatt.
+- `identity_id` stabil projektazonosító (`PRJ-*`).
+- `module_id` modulazonosító (`MOD-*`).
+- `file_id` fájlinventory-azonosító (`FILE-*`).
+- A repository elhelyezkedése nem bizonyítja az eredeti projektet.
+- Bizonyíték nélkül az eredet és modul-hozzárendelés `needs_review`, a reuse `not_assessed`.
 
-## 4. Branch-szabályok
+## 5. Központi registry szerepe
 
-- Minden írásnál explicit módon meg kell adni az engedélyezett célbranchet.
-- Nem szabad automatikusan a repository alapértelmezett branchére írni.
-- A `main` és más stabil ágak védelmét külön GitHub ruleset/branch protection beállításokkal kell biztosítani, ha a csomag és a jogosultságok ezt lehetővé teszik.
-- A központi repository kijelölt munkabranche: `All_project`.
-- Branch létrehozása, átnevezése, törlése vagy merge csak külön jóváhagyással végezhető.
-- A branch neve önmagában nem jogosultság: a tényleges hozzáférést a GitHub szabályai határozzák meg.
+A központi repository szabályzatot, projekt-/modul-/fájlazonosítókat, inventoryt és kapcsolatokat tárol. Nem másolja át a fejlesztési repositoryk teljes alkalmazáskódját, és nem helyettesíti a GitHub jogosultsági beállításait.
 
-## 5. Módosítási munkafolyamat
+## 6. Végleges tárhelyes telepítés
 
-1. Projekt és repository ellenőrzése.
-2. Branch és aktuális állapot ellenőrzése.
-3. Célfájl meglétének és tartalmának ellenőrzése.
-4. A módosítás hatókörének meghatározása.
-5. Csak a szükséges fájlok módosítása.
-6. Diff vagy módosítási eredmény áttekintése.
-7. Releváns tesztek futtatása, ha elérhetők.
-8. Commit készítése egyértelmű, projektet és célt leíró üzenettel.
-9. Eredmény, commit és esetleges tesztkorlátok jelentése.
-10. A központi nyilvántartás frissítése, ha repository-, branch-, státusz- vagy architektúra-adat változott.
+A végleges termék nem függhet a GitHubtól runtime közben.
 
-## 6. Törlés és nagy hatású műveletek
+- Az összes alkalmazáskód, statikus asset, szerveroldali kód, konfiguráció és szükséges adat a felhasználó saját tárhelyére kerül.
+- A GitHub a migrációig fejlesztési forrásként használható, de az éles weboldal nem hívhat GitHub API-t a működéséhez.
+- A két repository tartalma külön komponenshatárokkal, stabil projekt-/modul-/fájlazonosítókkal integrálható.
+- Nem kötelező Git merge, submodule vagy subtree; a végső könyvtár- és csomagstruktúrát a migrációs terv határozza meg.
+- A migráció elfogadási kapuja: GitHub-kapcsolat nélkül sikeres build, telepítés, regresszió, felhasználói munkafolyamat és visszaállítási próba.
 
-Fájlok tömeges törlése, repository archiválása/törlése, branch törlése, force push, history rewrite, merge stabil ágba vagy repositoryk közötti áthelyezés előtt külön, egyértelmű felhasználói jóváhagyás szükséges. A jóváhagyás nélküli műveletet meg kell állítani.
+## 7. Nagy hatású műveletek
 
-## 7. Dokumentáció
+Törlés, branch törlés, force push, history rewrite, merge stabil ágba, repository áthelyezés vagy tömeges fájlmódosítás külön jóváhagyást igényel.
 
-Minden projekt saját dokumentációs igazságforrással rendelkezik. A központi projektjegyzék csak az azonosításhoz és navigációhoz szükséges adatokat tartalmazza; nem másolja át a projektek teljes műszaki dokumentációját.
+## 8. Biztonság
 
-## 8. Szabályütközés
-
-Elsőbbségi sorrend:
-1. GitHub tényleges jogosultsági és biztonsági korlátozásai;
-2. a felhasználó legfrissebb, kifejezett utasítása;
-3. ez a központi szabályzat;
-4. az adott projekt dokumentációja és korábbi munkaszokásai.
-
-Ha a szabályok között ellentmondás van, ne találgass: állítsd meg az írást és kérj pontosítást.
-
-## 9. A szabályzat határai
-
-Ez a dokumentum működési előírás, nem technikai sandbox. Nem garantálja önmagában, hogy egy eszköz vagy integráció ne férjen hozzá más repositoryhoz. A tényleges elszigetelést a hozzáférési jogosultságok, branch-védelem és ellenőrzött eszközhasználat biztosítja.
+A központi repository nyilvános; minden tartalmát nyilvánosként kell kezelni. Tilos titkot, tokent, jelszót, privát kulcsot, session cookie-t vagy bizalmas felhasználói adatot commitolni. A szabályzat nem technikai sandbox; tényleges védelmet GitHub jogosultságok és ellenőrzött munkafolyamat ad.

@@ -43,5 +43,15 @@
     "This configuration is policy data and does not technically sandbox GitHub access.",
     "Actual access control depends on GitHub permissions, app installation scope, credentials, and available branch protection or rulesets.",
     "Never claim branch protection or repository isolation is active unless it has been verified in GitHub."
-  ]
+  ],
+  "deployment_policy": {
+    "github_role": "development_source_control_only",
+    "production_runtime_github_api_required": false,
+    "production_runtime_github_dependency_allowed": false,
+    "migration_target": "user_owned_hosting",
+    "preserve_repository_and_module_boundaries": true,
+    "preserve_project_module_file_identity": true,
+    "integration_method": "internal_modules_and_local_interfaces",
+    "notes": "The production website must run all application code on the user's hosting. GitHub may remain a development source during migration but is not a production runtime dependency."
+  }
 }
