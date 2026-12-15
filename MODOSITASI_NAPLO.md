@@ -19,3 +19,15 @@
 - Rögzítve a központi repository és az `All_project` munk branch.
 - Dokumentálva a nyilvános repositoryhoz igazított adatkezelés.
 - Bevezetve a művelet előtti repository-, branch- és fájlútvonal-ellenőrzés.
+
+
+## 2026-12-15 – 1.2 szemantikai besorolás és kapcsolatfeltárás
+
+- A STL Generators branch friss, élő HEAD-je: `ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1`; a 352 fájlos inventory ehhez a commitállapothoz lett szinkronizálva.
+- A felhasználó által közben hozzáadott `tests/import-workspace-ui.test.js` bekerült a fájltérképbe és egyedi `FILE-STLG-000352` azonosítót kapott.
+- 146 fájl modul-hozzárendelése történt meg explicit fájltérkép vagy ellenőrzött import alapján; 206 fájl besorolása nyitott maradt.
+- 55 közvetlen statikus importkapcsolat került a függőségi nyilvántartásba; ez részleges gráf, nem teljes runtime-dependency audit.
+- 7 bizonyított újrafelhasználási kapcsolat került a reuse registrybe.
+- A QAE státusza dokumentációs-only; a mappában jelenleg három dokumentációs fájl van, implementációs forrás nincs.
+- A M06/M07 CI futások az előző ellenőrzött forráscommiton zöldek; M06 valós fotós és böngészős elfogadás, M07 teljes böngészős és SVG round-trip elfogadás továbbra is nyitott.
+- A registry validátora kiterjesztve ellenőrzi az egyedi azonosítókat, a modulazonosítók létezését, a besorolási bizonyítékot és a függőségi/újrafelhasználási hivatkozások érvényességét.
