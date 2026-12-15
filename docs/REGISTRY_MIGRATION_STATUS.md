@@ -57,3 +57,20 @@ A gépi inventory nem teljes architekturális audit. A `module_id` és `origin_p
 - [ ] A közös szolgáltatások licenc-, verzió- és migrációs kompatibilitásának vizsgálata.
 
 A 55 kapcsolat részleges, forráskódban ellenőrzött statikus importgráf. Nem tekinthető teljes függőségi vagy runtime auditnak.
+
+
+## 2026-12-15 – Generátormodulok és Kulcstartó besorolása
+
+- [x] Litofán/Dombormű generátormodulok azonosítása a `generatorRegistry.js` és a külön modell/Inspector importok alapján.
+- [x] Kulcstartó önálló modulazonosítója és betű-/asset-/export szolgáltatáskapcsolatainak rögzítése.
+- [x] 352 fájl teljes inventoryjának szinkronizálása a `f677f383371752f6117e37d70fe3ff2bde7cf184` commitra.
+- [x] 208 fájl bizonyítékokon alapuló modul-hozzárendelése; 144 fájl felülvizsgálatra maradt.
+- [x] 90 statikus importkapcsolat és 12 újrafelhasználási kapcsolat rögzítése.
+
+### Következő auditfeladatok
+
+- [ ] A fennmaradó 144 fájl besorolása a fájltérkép és az HTML belépési pontok alapján.
+- [ ] A fő Litofán/Dombormű oldal inline scriptjeinek, generator registry és Inspector betöltési sorrendjének vizsgálata.
+- [ ] A Kulcstartó teljes HTML belépési és font/CDN betöltési útvonalának ellenőrzése.
+- [ ] Közös platform szolgáltatások tényleges fogyasztóinak teljes feltérképezése.
+- [ ] Runtime és külső függőségi gráf (Three.js, OpenType.js, Manifold, polygon-clipping) külön leltára.
