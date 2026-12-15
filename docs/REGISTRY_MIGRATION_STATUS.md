@@ -35,3 +35,25 @@ A gépi inventory nem teljes architekturális audit. A `module_id` és `origin_p
 3. Modul-hozzárendelések validálása tesztekkel és dokumentációval.
 4. Kód-újrafelhasználási és függőségi kapcsolatok feltárása.
 5. A migrációs célstruktúra elkészítése; csak ezután történhet tényleges repository-összevonás vagy telepítés.
+
+
+## 2026-12-15 – Szemantikai leltár és részleges kapcsolati gráf
+
+- [x] A friss STL Generators branch teljes, nem csonkolt tree-je alapján 352 fájl inventoryja.
+- [x] Egyedi fájlazonosítók és 352 egyedi útvonal; az új import workspace teszt `FILE-STLG-000352` azonosítót kapott.
+- [x] 146 fájl modul-hozzárendelése dokumentált fájltérkép vagy ellenőrzött forrásimport alapján.
+- [x] 55 közvetlen statikus importkapcsolat rögzítve.
+- [x] 7 bizonyított újrafelhasználási kapcsolat rögzítve.
+- [x] Külön Shared Platform Services és Mesh Import Workspace modulazonosító bevezetve.
+- [x] A QAE jelenlegi állapota dokumentációs-only-ként rögzítve; implementációs forrás még nincs.
+
+### Nyitott feladatok
+
+- [ ] A fennmaradó 206 fájl besorolása.
+- [ ] HTML belépési pontok, script betöltési sorrendek, dinamikus importok, CDN/WASM, CSS és asset függőségek feltérképezése.
+- [ ] Teljes runtime gráf és ténylegesen betöltött modulok ellenőrzése.
+- [ ] Eredeti projekt-hozzárendelések git-történet alapján történő bizonyítása.
+- [ ] A 2D Vector Engine és a Parametric 3D Studio közötti tervezett M08 integráció határainak véglegesítése.
+- [ ] A közös szolgáltatások licenc-, verzió- és migrációs kompatibilitásának vizsgálata.
+
+A 55 kapcsolat részleges, forráskódban ellenőrzött statikus importgráf. Nem tekinthető teljes függőségi vagy runtime auditnak.
