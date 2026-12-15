@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+  "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
   "generated_from": "GitHub recursive tree API",
   "generated_at": "2026-12-15",
   "expected_file_count": 352,
@@ -29,7 +29,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000002",
@@ -48,7 +48,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -68,7 +68,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -88,7 +88,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -108,7 +108,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000006",
@@ -127,7 +127,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -147,7 +147,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000008",
@@ -166,7 +166,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000009",
@@ -185,7 +185,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000010",
@@ -204,7 +204,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000011",
@@ -223,7 +223,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000012",
@@ -242,7 +242,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000013",
@@ -261,7 +261,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -274,14 +274,15 @@
       "git_blob_sha": "3394ca272a34be7694a998172b5229471e4ea7c9",
       "git_mode": "100644",
       "file_type": "css",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000015",
@@ -300,7 +301,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 432–439. sora a lézeres képelőkészítő varázsló implementációs fájljait nevezi meg."
     },
     {
@@ -320,7 +321,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -340,7 +341,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000018",
@@ -359,7 +360,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000019",
@@ -378,7 +379,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000020",
@@ -397,7 +398,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000021",
@@ -416,7 +417,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000022",
@@ -435,7 +436,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000023",
@@ -447,14 +448,15 @@
       "git_blob_sha": "c0dcfcb5c64f9b44d4601b82af03d89e037c1e30",
       "git_mode": "100644",
       "file_type": "css",
-      "module_id": null,
+      "module_id": "MOD-STLG-SHARED-PLATFORM",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép kifejezetten közös előzmény- és stúdiótéma-szolgáltatásként írja le."
     },
     {
       "file_id": "FILE-STLG-000024",
@@ -473,7 +475,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000025",
@@ -492,7 +494,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000026",
@@ -511,7 +513,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000027",
@@ -530,7 +532,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000028",
@@ -549,7 +551,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000029",
@@ -568,7 +570,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000030",
@@ -587,7 +589,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000031",
@@ -606,7 +608,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000032",
@@ -625,7 +627,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000033",
@@ -644,7 +646,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000034",
@@ -663,7 +665,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000351",
@@ -682,7 +684,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000035",
@@ -701,7 +703,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000036",
@@ -720,7 +722,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000037",
@@ -739,7 +741,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000038",
@@ -758,7 +760,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000039",
@@ -777,7 +779,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000040",
@@ -796,7 +798,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -816,7 +818,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000042",
@@ -835,7 +837,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000043",
@@ -854,7 +856,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000044",
@@ -873,7 +875,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000045",
@@ -892,7 +894,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000046",
@@ -911,7 +913,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000047",
@@ -920,7 +922,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "fajlterkep.md",
-      "git_blob_sha": "fc0dc31b9e41b50cab46bb33a71fe271c0398980",
+      "git_blob_sha": "6a7a7bd23208670466c59a4b052073153d9356e0",
       "git_mode": "100644",
       "file_type": "md",
       "module_id": null,
@@ -930,7 +932,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000048",
@@ -949,7 +951,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -969,7 +971,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000050",
@@ -988,7 +990,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -1008,7 +1010,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -1028,7 +1030,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000053",
@@ -1047,7 +1049,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000054",
@@ -1059,14 +1061,15 @@
       "git_blob_sha": "94c33b7dc990e178048ab778d84d91f0037590bc",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000055",
@@ -1078,14 +1081,15 @@
       "git_blob_sha": "94fe3c1ac0c4620428710fba38617ce7e2c427d2",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000056",
@@ -1097,14 +1101,15 @@
       "git_blob_sha": "c8a8a9aff519ca8d2f5c111ef3dfe8a6fe8c452e",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000057",
@@ -1116,14 +1121,15 @@
       "git_blob_sha": "6b06497c956d2939ce52786f2fdb4eee30aa4d5e",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000058",
@@ -1135,14 +1141,15 @@
       "git_blob_sha": "cf61bff0d69da72e7f1db50760a0069b7776339e",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000059",
@@ -1161,7 +1168,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000060",
@@ -1180,7 +1187,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000061",
@@ -1192,14 +1199,15 @@
       "git_blob_sha": "ad834926b0d7b39166d9d8fae72c625d1381ff0b",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000062",
@@ -1218,7 +1226,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000063",
@@ -1230,14 +1238,15 @@
       "git_blob_sha": "5399ad2e0465bc1bcdcc295d2fdf396ad3f1bb70",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000064",
@@ -1256,7 +1265,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -1276,7 +1285,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -1296,7 +1305,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -1316,7 +1325,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000068",
@@ -1335,7 +1344,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000069",
@@ -1354,7 +1363,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000070",
@@ -1373,7 +1382,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000071",
@@ -1385,14 +1394,15 @@
       "git_blob_sha": "9cef9d5b43bdc39804500089e5406f847c7415e8",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000072",
@@ -1404,14 +1414,15 @@
       "git_blob_sha": "0ec2eb2247fc9ab9d063c5e42c2ef4e9022209ce",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000073",
@@ -1423,14 +1434,15 @@
       "git_blob_sha": "0780ee563fd9063da7a29fbdf7c7318e495fd4b8",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000074",
@@ -1442,14 +1454,15 @@
       "git_blob_sha": "e53762998a4309933ce801e4e0bc5a1a54f755b3",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000075",
@@ -1461,14 +1474,15 @@
       "git_blob_sha": "ecd7837d779de987c910607c734850d039c2c624",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000076",
@@ -1480,14 +1494,15 @@
       "git_blob_sha": "699a1fbb2971c8fa5547958fd142840a8d472117",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-SHARED-PLATFORM",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép kifejezetten közös előzmény- és stúdiótéma-szolgáltatásként írja le."
     },
     {
       "file_id": "FILE-STLG-000077",
@@ -1499,14 +1514,15 @@
       "git_blob_sha": "c7b14338c6288cc1028706633e688b8e79d3f9c2",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000078",
@@ -1518,14 +1534,15 @@
       "git_blob_sha": "cb8ae7b5b2f692c58cb27445d575dde6c433e8d5",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000079",
@@ -1544,7 +1561,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000080",
@@ -1563,7 +1580,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000081",
@@ -1582,7 +1599,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -1602,7 +1619,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -1615,14 +1632,15 @@
       "git_blob_sha": "558fbc3147cbe92504b4b168bf09bf1d696f2a43",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000084",
@@ -1634,14 +1652,15 @@
       "git_blob_sha": "edb925d225cd4e89d24bf09addca6671648644c5",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000085",
@@ -1653,14 +1672,15 @@
       "git_blob_sha": "b166ae915aca1837387fae4ff1ee1067ffdff2e8",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000086",
@@ -1672,14 +1692,15 @@
       "git_blob_sha": "82f578abc801b1f75585ead84042ada01d375b80",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000087",
@@ -1691,14 +1712,15 @@
       "git_blob_sha": "1855f2a5bfb926b6f2839b93e5f6098063cb1c30",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000088",
@@ -1717,7 +1739,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000089",
@@ -1736,7 +1758,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000090",
@@ -1748,14 +1770,15 @@
       "git_blob_sha": "44b76bed8519f946c92b36548d3cb30a21c661ef",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000091",
@@ -1767,14 +1790,15 @@
       "git_blob_sha": "64bd3aad903888c794a09b24e61e26ff94d26130",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000092",
@@ -1786,14 +1810,15 @@
       "git_blob_sha": "00a4b7747c6192a744d5431d35f4eea37258f15b",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000093",
@@ -1805,14 +1830,15 @@
       "git_blob_sha": "c0a7f7b30679c54d84fa8171866264411b1a6bf8",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000094",
@@ -1824,14 +1850,15 @@
       "git_blob_sha": "37e5b07581aa6daa4bcb16e2946e4106ab0dd13a",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000095",
@@ -1850,7 +1877,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -1863,14 +1890,15 @@
       "git_blob_sha": "3276d4061b36348a9df3c253c02c8b4b8d9da257",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000097",
@@ -1889,7 +1917,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000098",
@@ -1901,14 +1929,15 @@
       "git_blob_sha": "9442dff0583e732f26cb55871558340dc3b3900f",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000099",
@@ -1927,7 +1956,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000100",
@@ -1946,7 +1975,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép M05 Image Pipeline szakasza explicit módon nevezi meg ezeket a fájlokat és a kompatibilitási adaptert."
     },
     {
@@ -1966,7 +1995,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -1986,7 +2015,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -2006,7 +2035,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -2026,7 +2055,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -2046,7 +2075,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -2066,7 +2095,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -2086,7 +2115,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -2106,7 +2135,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -2126,7 +2155,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000110",
@@ -2138,14 +2167,15 @@
       "git_blob_sha": "ea7d9ed9e4566c47c5c1cf2f7873a4525a916895",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000111",
@@ -2164,7 +2194,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000112",
@@ -2183,7 +2213,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000113",
@@ -2202,7 +2232,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000114",
@@ -2221,7 +2251,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2241,7 +2271,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2261,7 +2291,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2281,7 +2311,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2301,7 +2331,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2321,7 +2351,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2341,7 +2371,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000121",
@@ -2360,7 +2390,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000122",
@@ -2379,7 +2409,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000123",
@@ -2398,7 +2428,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000124",
@@ -2417,7 +2447,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000125",
@@ -2436,7 +2466,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000126",
@@ -2455,7 +2485,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000127",
@@ -2474,7 +2504,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000128",
@@ -2493,7 +2523,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000129",
@@ -2512,7 +2542,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000130",
@@ -2531,7 +2561,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2551,7 +2581,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2571,7 +2601,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000133",
@@ -2590,7 +2620,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000134",
@@ -2609,7 +2639,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000135",
@@ -2628,7 +2658,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000136",
@@ -2647,7 +2677,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2667,7 +2697,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000138",
@@ -2686,7 +2716,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000139",
@@ -2705,7 +2735,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2725,7 +2755,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000141",
@@ -2744,7 +2774,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000142",
@@ -2763,7 +2793,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2783,7 +2813,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2803,7 +2833,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -2823,7 +2853,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000146",
@@ -2842,7 +2872,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000147",
@@ -2861,7 +2891,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000148",
@@ -2880,7 +2910,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000149",
@@ -2899,7 +2929,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000150",
@@ -2918,7 +2948,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000151",
@@ -2930,14 +2960,15 @@
       "git_blob_sha": "ae943bae8ec240a74b88e04503eeb5d5b2851944",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000152",
@@ -2949,14 +2980,15 @@
       "git_blob_sha": "3e2e9bfc2c10bcb167e27f1b7ba56212ebffcf88",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000153",
@@ -2975,7 +3007,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 432–439. sora a lézeres képelőkészítő varázsló implementációs fájljait nevezi meg."
     },
     {
@@ -2995,7 +3027,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000155",
@@ -3007,14 +3039,15 @@
       "git_blob_sha": "2d9ac68660eec95bfe4aef639fb3ca396a1543fa",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000156",
@@ -3033,7 +3066,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -3053,7 +3086,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -3073,7 +3106,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -3086,14 +3119,15 @@
       "git_blob_sha": "0a8a5264898a1ae9642d10af135d8057180951c7",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000160",
@@ -3112,7 +3146,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000161",
@@ -3131,7 +3165,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -3151,7 +3185,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3171,7 +3205,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3191,7 +3225,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3211,7 +3245,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3231,7 +3265,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3251,7 +3285,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3271,7 +3305,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3291,7 +3325,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -3304,14 +3338,15 @@
       "git_blob_sha": "b50f2d1efb31035c5d91dd2dc2b420519d132179",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000171",
@@ -3330,7 +3365,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000172",
@@ -3349,7 +3384,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000173",
@@ -3368,7 +3403,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000174",
@@ -3380,14 +3415,15 @@
       "git_blob_sha": "cc946159fbcfc607c75fe72484e838fb6b94e1cf",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000175",
@@ -3406,7 +3442,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000176",
@@ -3425,7 +3461,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -3445,7 +3481,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000178",
@@ -3464,7 +3500,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000179",
@@ -3476,14 +3512,15 @@
       "git_blob_sha": "3fe012c2a43f4aa1d5ff37cfa5be9208f0935cc9",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000180",
@@ -3495,14 +3532,15 @@
       "git_blob_sha": "dad9474d2fc78ad818060f70276be6da4bd5bbfb",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000181",
@@ -3514,14 +3552,15 @@
       "git_blob_sha": "9f11a66cdf469f67da672def523aa42f7054f5d5",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000182",
@@ -3533,14 +3572,15 @@
       "git_blob_sha": "071e572c745cb1fd6d1085ac38bfacaa09c0362d",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000183",
@@ -3559,7 +3599,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000184",
@@ -3578,7 +3618,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000185",
@@ -3590,14 +3630,15 @@
       "git_blob_sha": "5aeb1f443cac4c5d738ee855b469fcf688062f6a",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000186",
@@ -3609,14 +3650,15 @@
       "git_blob_sha": "886f81cfc9b14684b48f172ba333cd4f547cda1e",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000187",
@@ -3628,14 +3670,15 @@
       "git_blob_sha": "0b9e5cefe1d43a8c72b106547a35fa9848aa5544",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000188",
@@ -3647,14 +3690,15 @@
       "git_blob_sha": "19fdd5a5287e45ebf8d2d8e06b1b69f842bd34c6",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000189",
@@ -3666,14 +3710,15 @@
       "git_blob_sha": "645dc4adad1d00e5bf517525381fccd327a19cbd",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000190",
@@ -3685,14 +3730,15 @@
       "git_blob_sha": "c16eee538533eb576ae61e43f0f399b7fc8b3790",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000191",
@@ -3704,14 +3750,15 @@
       "git_blob_sha": "c56b6b431a6baf61d34bc014eb12b88440453ccd",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000192",
@@ -3730,7 +3777,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000193",
@@ -3749,7 +3796,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000194",
@@ -3768,7 +3815,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000195",
@@ -3787,7 +3834,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -3807,7 +3854,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -3827,7 +3874,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000198",
@@ -3846,7 +3893,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000199",
@@ -3865,7 +3912,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000200",
@@ -3877,14 +3924,15 @@
       "git_blob_sha": "4dc4c2fb850da18279431591ec7e97169b4daca5",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000201",
@@ -3896,14 +3944,15 @@
       "git_blob_sha": "63629867dab0e7b43f107063feb64febeb7a06da",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000202",
@@ -3915,14 +3964,15 @@
       "git_blob_sha": "901343d53f13ecd09cc34526ad616b41b6bb6e03",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000203",
@@ -3934,14 +3984,15 @@
       "git_blob_sha": "47f3b220f5b879449eb7ed67144eb9b4736f5bec",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000204",
@@ -3960,7 +4011,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000205",
@@ -3979,7 +4030,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000206",
@@ -3998,7 +4049,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000207",
@@ -4017,7 +4068,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000208",
@@ -4036,7 +4087,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000209",
@@ -4055,7 +4106,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000210",
@@ -4074,7 +4125,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -4094,7 +4145,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000212",
@@ -4113,7 +4164,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000213",
@@ -4132,7 +4183,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -4145,14 +4196,15 @@
       "git_blob_sha": "4fcb27486dab4d0ba1f0950ee4aee6aa95f0b859",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000215",
@@ -4164,14 +4216,15 @@
       "git_blob_sha": "b61514179004c80668133efe556a08d1af05289d",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000216",
@@ -4190,7 +4243,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000217",
@@ -4209,7 +4262,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4229,7 +4282,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4249,7 +4302,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4269,7 +4322,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -4289,7 +4342,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4309,7 +4362,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4329,7 +4382,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4349,7 +4402,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4369,7 +4422,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4389,7 +4442,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4409,7 +4462,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -4429,7 +4482,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4449,7 +4502,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4469,7 +4522,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4489,7 +4542,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4509,7 +4562,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép M05 Image Pipeline szakasza explicit módon nevezi meg ezeket a fájlokat és a kompatibilitási adaptert."
     },
     {
@@ -4529,7 +4582,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4549,7 +4602,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4569,7 +4622,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4589,7 +4642,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4609,7 +4662,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4629,7 +4682,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4649,7 +4702,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4669,7 +4722,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4689,7 +4742,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4709,7 +4762,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000243",
@@ -4728,7 +4781,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric és Portrait fájltérképek, valamint a közös platform fájltérkép megosztott szolgáltatásként azonosítják; ahol közvetlen importot is ellenőriztünk, azt a dependency registry rögzíti."
     },
     {
@@ -4741,14 +4794,15 @@
       "git_blob_sha": "c7f2c52a04b3781f28df7f3fd1c92b632b9cae1b",
       "git_mode": "100644",
       "file_type": "html",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000245",
@@ -4767,7 +4821,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 432–439. sora a lézeres képelőkészítő varázsló implementációs fájljait nevezi meg."
     },
     {
@@ -4787,7 +4841,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -4807,7 +4861,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000248",
@@ -4819,14 +4873,15 @@
       "git_blob_sha": "07dfa4d0c23d58338b69d241147b2a2907885406",
       "git_mode": "100644",
       "file_type": "html",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000249",
@@ -4845,7 +4900,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000250",
@@ -4864,7 +4919,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000251",
@@ -4883,7 +4938,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -4903,7 +4958,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -4923,7 +4978,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M08 dokumentum kifejezetten előkészítési javaslatként azonosítja az M08 modult."
     },
     {
@@ -4943,7 +4998,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M09 dokumentum kifejezetten fejlesztési specifikációként azonosítja az M09 modult."
     },
     {
@@ -4963,7 +5018,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000256",
@@ -4982,7 +5037,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -5002,7 +5057,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -5022,7 +5077,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -5042,7 +5097,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -5062,7 +5117,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000261",
@@ -5081,7 +5136,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5101,7 +5156,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5121,7 +5176,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5141,7 +5196,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5161,7 +5216,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5181,7 +5236,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5201,7 +5256,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5221,7 +5276,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5241,7 +5296,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5261,7 +5316,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -5281,7 +5336,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000272",
@@ -5300,7 +5355,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000273",
@@ -5319,7 +5374,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000274",
@@ -5338,7 +5393,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Quality Assessment Engine saját fájltérképe és leirata dokumentálja a különálló modult; jelenleg csak dokumentáció található a mappában."
     },
     {
@@ -5358,7 +5413,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Quality Assessment Engine saját fájltérképe és leirata dokumentálja a különálló modult; jelenleg csak dokumentáció található a mappában."
     },
     {
@@ -5378,7 +5433,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Quality Assessment Engine saját fájltérképe és leirata dokumentálja a különálló modult; jelenleg csak dokumentáció található a mappában."
     },
     {
@@ -5398,7 +5453,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000278",
@@ -5410,14 +5465,15 @@
       "git_blob_sha": "128eb0c54709b9f72b8689b12abd97da725f708f",
       "git_mode": "100644",
       "file_type": "html",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000279",
@@ -5436,7 +5492,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000280",
@@ -5455,7 +5511,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000281",
@@ -5474,7 +5530,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000282",
@@ -5486,14 +5542,15 @@
       "git_blob_sha": "1765f37e92cc2ae98d49005c915e1b801cdd84a1",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000283",
@@ -5512,7 +5569,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000284",
@@ -5531,7 +5588,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000285",
@@ -5550,7 +5607,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000286",
@@ -5569,7 +5626,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000287",
@@ -5581,14 +5638,15 @@
       "git_blob_sha": "c21db93365f193e03b3c177b4e304057ad6d1b63",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-KEYCHAIN",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép Kulcstartó szakasza, a keychain editor közvetlen importjai és a font-system regressziós teszt igazolják a modul-hozzárendelést."
     },
     {
       "file_id": "FILE-STLG-000288",
@@ -5600,14 +5658,15 @@
       "git_blob_sha": "e31cf1ce9c4e2333ae23f929e0e3a5d1a61e642a",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000289",
@@ -5626,7 +5685,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000290",
@@ -5645,7 +5704,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -5665,7 +5724,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép M05 Image Pipeline szakasza explicit módon nevezi meg ezeket a fájlokat és a kompatibilitási adaptert."
     },
     {
@@ -5685,7 +5744,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -5705,7 +5764,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -5725,7 +5784,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -5745,7 +5804,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -5765,7 +5824,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -5785,7 +5844,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000297",
@@ -5804,7 +5863,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -5824,7 +5883,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000299",
@@ -5843,7 +5902,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000300",
@@ -5862,7 +5921,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000301",
@@ -5881,7 +5940,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -5901,7 +5960,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000303",
@@ -5920,7 +5979,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -5940,7 +5999,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000305",
@@ -5959,7 +6018,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -5979,7 +6038,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000307",
@@ -5998,7 +6057,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000308",
@@ -6017,7 +6076,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 432–439. sora a lézeres képelőkészítő varázsló implementációs fájljait nevezi meg."
     },
     {
@@ -6037,7 +6096,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép 202–251. sora a lézeres vektorszerkesztő fájljait és a hozzá tartozó teszteket nevezi meg."
     },
     {
@@ -6050,14 +6109,15 @@
       "git_blob_sha": "f69e4361c3bc1bdbed92127724d50249825aeec0",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000311",
@@ -6076,7 +6136,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -6096,7 +6156,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -6116,7 +6176,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -6136,7 +6196,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -6156,7 +6216,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M06 dokumentum 107–139. sora és a fő fájltérkép M06 szakasza név szerint felsorolja ezeket a motor-, adapter-, validátor-, workflow- és tesztfájlokat."
     },
     {
@@ -6176,7 +6236,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Importáló munkafelület és 3D modellimport szakaszai, valamint az import-workspace-ui.test.js forrásellenőrzése alapján."
     },
     {
@@ -6196,7 +6256,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A fő fájltérkép Mesh Repair és Intelligent Mesh Repair szakaszai név szerint rögzítik ezeket a forrásokat és teszteket."
     },
     {
@@ -6216,7 +6276,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000319",
@@ -6235,7 +6295,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -6255,7 +6315,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -6275,7 +6335,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -6295,7 +6355,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Parametric 3D Studio saját fájltérképe és a fő fájltérkép a megvalósított fájlokat név szerint sorolja fel."
     },
     {
@@ -6315,7 +6375,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000324",
@@ -6334,7 +6394,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000325",
@@ -6353,7 +6413,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "A Portrait Relief Studio saját fájltérképe és workflow-ja explicit módon határolja a projekt saját forrásait és tesztjeit."
     },
     {
@@ -6373,7 +6433,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000327",
@@ -6392,7 +6452,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000328",
@@ -6404,14 +6464,15 @@
       "git_blob_sha": "00d2cad8d6793b0b377b53d129175119567b07ca",
       "git_mode": "100644",
       "file_type": "html",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000329",
@@ -6423,14 +6484,15 @@
       "git_blob_sha": "bd99db9f9f7da49e99e0b954c33a2a6378b4775b",
       "git_mode": "100644",
       "file_type": "js",
-      "module_id": null,
+      "module_id": "MOD-STLG-RELIEF-GENERATORS",
       "origin_project_id": null,
       "origin_status": "needs_review",
-      "module_status": "needs_review",
+      "module_status": "verified",
       "reuse_status": "not_assessed",
-      "inventory_status": "indexed_unclassified",
-      "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+      "classification_evidence": "A fő fájltérkép JavaScript modell/geometria/UI szakaszai és a 2026-12-15-i Generátormodulok kiegészítés név szerint azonosítja ezeket a Litofán/Dombormű fájlokat."
     },
     {
       "file_id": "FILE-STLG-000330",
@@ -6449,7 +6511,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000331",
@@ -6468,7 +6530,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000332",
@@ -6487,7 +6549,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000333",
@@ -6506,7 +6568,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000334",
@@ -6525,7 +6587,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6545,7 +6607,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6565,7 +6627,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6585,7 +6647,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6605,7 +6667,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6625,7 +6687,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6645,7 +6707,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6665,7 +6727,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6685,7 +6747,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6705,7 +6767,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6725,7 +6787,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6745,7 +6807,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6765,7 +6827,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6785,7 +6847,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6805,7 +6867,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
       "classification_evidence": "Az M07 Vector Engine dokumentum 270–326. sora és a fő fájltérkép M07 szakaszai explicit módon rögzítik a fájlokat és tesztkapcsolatokat."
     },
     {
@@ -6825,7 +6887,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     },
     {
       "file_id": "FILE-STLG-000350",
@@ -6844,7 +6906,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "indexed_unclassified",
       "classification_source": "repository_tree_only",
-      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     }
   ]
 }
