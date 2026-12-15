@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_scanned_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+  "last_scanned_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
   "scan_status": "partial_static_import_scan",
   "relationships": [
     {
@@ -667,7 +667,427 @@
         "line": 1
       },
       "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0056",
+      "from_file_path": "js/generatorRegistry.js",
+      "to_file_path": "js/generators/lithophane/model.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/generatorRegistry.js",
+        "line": 5
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0057",
+      "from_file_path": "js/generatorRegistry.js",
+      "to_file_path": "js/generators/lithophane/inspector.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/generatorRegistry.js",
+        "line": 6
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0058",
+      "from_file_path": "js/generatorRegistry.js",
+      "to_file_path": "js/generators/emboss/model.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/generatorRegistry.js",
+        "line": 7
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0059",
+      "from_file_path": "js/generatorRegistry.js",
+      "to_file_path": "js/generators/emboss/inspector.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/generatorRegistry.js",
+        "line": 8
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0060",
+      "from_file_path": "js/generators/lithophane/inspector.js",
+      "to_file_path": "js/i18n.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/generators/lithophane/inspector.js",
+        "line": 1
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0061",
+      "from_file_path": "js/generators/emboss/inspector.js",
+      "to_file_path": "js/i18n.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/generators/emboss/inspector.js",
+        "line": 1
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0062",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/editorHistory.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 6
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0063",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/fonts/fontCatalog.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 7
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0064",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/fonts/fontPicker.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 8
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0065",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/fonts/fontGeometry.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 9
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0066",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/studioAssetAdapters.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 10
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0067",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/threeGltfAdapter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 11
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0068",
+      "from_file_path": "js/keychain.js",
+      "to_file_path": "js/exportManagerUI.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/keychain.js",
+        "line": 12
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0069",
+      "from_file_path": "js/fonts/fontPicker.js",
+      "to_file_path": "js/fonts/fontCatalog.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/fonts/fontPicker.js",
+        "line": 1
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0070",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/threeViewport.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 8
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0071",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/threeGltfAdapter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 9
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0072",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/preview2D.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 10
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0073",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/studioCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 11
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0074",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/stlExporter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 12
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0075",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/threeMFExporter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 13
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0076",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/i18n.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 14
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0077",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/studioNavigation.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 15
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0078",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/studioWorkspace.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 16
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0079",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/platformShell.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 17
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0080",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/studioState.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 18
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0081",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/inspectorRenderer.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 19
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0082",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/colorPaletteOptimizer.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 20
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0083",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/themeSettings.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 21
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0084",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/pullToRefresh.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 22
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0085",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/projectRepository.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 23
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0086",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/ai3DStudioUI.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 24
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0087",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/undoManager.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 25
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0088",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/exportManagerUI.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 26
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0089",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/imageAnalysisUI.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 27
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
+    },
+    {
+      "relationship_id": "DEP-STLG-0090",
+      "from_file_path": "js/appShell.js",
+      "to_file_path": "js/imageAnalysisPersistence.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/appShell.js",
+        "line": 28
+      },
+      "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184"
     }
   ],
-  "notes": "A közvetlen importkapcsolatok részleges, forráskódban ellenőrzött mintája. Nem teljes runtime gráf: HTML script entry pointok, dinamikus importok, CDN/WASM, globális függőségek és CSS/asset hivatkozások külön felmérendők. Az üres vagy hiányzó kapcsolat nem bizonyít függőségmentességet."
+  "notes": "A közvetlen importkapcsolatok részleges, forráskódban ellenőrzött mintája. A második körben a Litofán/Dombormű generátorregiszter, a Kulcstartó, valamint az appShell fő importjai is bekerültek. Nem teljes runtime gráf: HTML script entry pointok, dinamikus importok, CDN/WASM, globális függőségek és CSS/asset hivatkozások külön felmérendők."
 }
