@@ -16,7 +16,7 @@ Dátum: 2026-12-15
 
 ## Még nem elvégzett vizsgálatok
 
-- [ ] A 350 fájl szemantikai besorolása a fő és alprojekt fájltérképek alapján.
+- [ ] A 351 fájl szemantikai besorolása a fő és alprojekt fájltérképek alapján.
 - [ ] Import-/export- és hívási gráf gépi felmérése.
 - [ ] Runtime belépési pontok és ténylegesen betöltött modulok ellenőrzése.
 - [ ] Git-történet és eredeti projekt-hozzárendelések felülvizsgálata.
