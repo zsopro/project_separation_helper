@@ -1,12 +1,673 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "registry_type": "dependency_registry",
   "repository_project_id": "stl_generators",
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_scanned_commit": "bed65aca8964feebe67014b53c9483a90bd5632f",
-  "scan_status": "not_yet_scanned",
-  "relationships": [],
-  "notes": "A függőségi gráf nincs még teljesen feltérképezve. Ne tekintsük az üres listát annak bizonyítékaként, hogy nincsenek függőségek."
+  "last_scanned_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+  "scan_status": "partial_static_import_scan",
+  "relationships": [
+    {
+      "relationship_id": "DEP-STLG-0001",
+      "from_file_path": "js/imageAnalysisVectorAdapter.js",
+      "to_file_path": "js/vector/document.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/imageAnalysisVectorAdapter.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0002",
+      "from_file_path": "js/imageAnalysisVectorAdapter.js",
+      "to_file_path": "js/vector/compoundPathValidator.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/imageAnalysisVectorAdapter.js",
+        "line": 2
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0003",
+      "from_file_path": "js/vector/adapters/m06Engine.js",
+      "to_file_path": "js/imageAnalysisVectorAdapter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/adapters/m06Engine.js",
+        "line": 5
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0004",
+      "from_file_path": "js/vector/adapters/m06Engine.js",
+      "to_file_path": "js/vector/engine.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/adapters/m06Engine.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0005",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/vector/renderer.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 8
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0006",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/image/imagePipeline.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 9
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0007",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/vector/toolpathGenerator.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 10
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0008",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/interaction/contextMenu.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 11
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0009",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/interaction/interactionCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 12
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0010",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/interaction/adapters/laser.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 13
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0011",
+      "from_file_path": "js/vector/editor.js",
+      "to_file_path": "js/vector/m06ImportBridge.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/editor.js",
+        "line": 14
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0012",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/document.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0013",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/objectModel.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 7
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0014",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/transforms.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 8
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0015",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/layerManager.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 9
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0016",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/selection.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 10
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0017",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/history.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 11
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0018",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/compoundPathValidator.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 12
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0019",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/projectIO.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 13
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0020",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/operationModel.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 14
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0021",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/routeOptimizer.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 15
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0022",
+      "from_file_path": "js/vector/engine.js",
+      "to_file_path": "js/vector/toolpathMetrics.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/engine.js",
+        "line": 16
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0023",
+      "from_file_path": "js/vector/compoundPathGeometry.js",
+      "to_file_path": "js/vector/geometry.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/compoundPathGeometry.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0024",
+      "from_file_path": "js/vector/compoundPathGeometry.js",
+      "to_file_path": "js/vector/compoundPathValidator.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/compoundPathGeometry.js",
+        "line": 7
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0025",
+      "from_file_path": "js/vector/polygonBoolean.js",
+      "to_file_path": "js/vector/geometry.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/polygonBoolean.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0026",
+      "from_file_path": "js/vector/polygonBoolean.js",
+      "to_file_path": "js/vector/compoundPathValidator.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/polygonBoolean.js",
+        "line": 7
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0027",
+      "from_file_path": "js/vector/commands.js",
+      "to_file_path": "js/vector/objectModel.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/commands.js",
+        "line": 5
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0028",
+      "from_file_path": "js/vector/commands.js",
+      "to_file_path": "js/vector/transforms.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/vector/commands.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0029",
+      "from_file_path": "js/parametric3d/assetAdapter.js",
+      "to_file_path": "js/parametric3d/primitiveGeometry.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/assetAdapter.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0030",
+      "from_file_path": "js/parametric3d/assetAdapter.js",
+      "to_file_path": "js/parametric3d/sceneDocument.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/assetAdapter.js",
+        "line": 2
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0031",
+      "from_file_path": "js/parametric3d/assetAdapter.js",
+      "to_file_path": "js/genericAssetCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/assetAdapter.js",
+        "line": 3
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0032",
+      "from_file_path": "js/parametric3d/sceneController.js",
+      "to_file_path": "js/parametric3d/sceneDocument.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/sceneController.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0033",
+      "from_file_path": "js/parametric3d/sceneController.js",
+      "to_file_path": "js/parametric3d/primitiveGeometry.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/sceneController.js",
+        "line": 2
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0034",
+      "from_file_path": "js/parametric3d/studioBootstrap.js",
+      "to_file_path": "js/parametric3d/sceneController.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/studioBootstrap.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0035",
+      "from_file_path": "js/parametric3d/studioBootstrap.js",
+      "to_file_path": "js/parametric3d/viewportAdapter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/studioBootstrap.js",
+        "line": 2
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0036",
+      "from_file_path": "js/parametric3d/studioBootstrap.js",
+      "to_file_path": "js/parametric3d/assetAdapter.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/studioBootstrap.js",
+        "line": 3
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0037",
+      "from_file_path": "js/parametric3d/studioBootstrap.js",
+      "to_file_path": "js/projectRepository.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/studioBootstrap.js",
+        "line": 4
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0038",
+      "from_file_path": "js/parametric3d/studioBootstrap.js",
+      "to_file_path": "js/exportManagerUI.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/studioBootstrap.js",
+        "line": 5
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0039",
+      "from_file_path": "js/parametric3d/studioBootstrap.js",
+      "to_file_path": "js/parametric3d/manifoldKernel.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/studioBootstrap.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0040",
+      "from_file_path": "js/parametric3d/manifoldKernel.js",
+      "to_file_path": "js/parametric3d/primitiveGeometry.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/manifoldKernel.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0041",
+      "from_file_path": "js/parametric3d/manifoldKernel.js",
+      "to_file_path": "js/parametric3d/geometryValidation.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/parametric3d/manifoldKernel.js",
+        "line": 7
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0042",
+      "from_file_path": "js/studioAssetAdapters.js",
+      "to_file_path": "js/studioCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/studioAssetAdapters.js",
+        "line": 5
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0043",
+      "from_file_path": "js/studioAssetAdapters.js",
+      "to_file_path": "js/genericAssetCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/studioAssetAdapters.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0044",
+      "from_file_path": "js/exportManager.js",
+      "to_file_path": "js/genericAssetCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/exportManager.js",
+        "line": 8
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0045",
+      "from_file_path": "js/exportManagerUI.js",
+      "to_file_path": "js/exportManager.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/exportManagerUI.js",
+        "line": 2
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0046",
+      "from_file_path": "js/exportManagerUI.js",
+      "to_file_path": "js/operationFeedback.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/exportManagerUI.js",
+        "line": 3
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0047",
+      "from_file_path": "js/exportManagerUI.js",
+      "to_file_path": "js/zipPackager.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/exportManagerUI.js",
+        "line": 4
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0048",
+      "from_file_path": "js/threeViewport.js",
+      "to_file_path": "js/studioCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/threeViewport.js",
+        "line": 10
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0049",
+      "from_file_path": "js/threeViewport.js",
+      "to_file_path": "js/genericAssetCore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/threeViewport.js",
+        "line": 11
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0050",
+      "from_file_path": "js/threeViewport.js",
+      "to_file_path": "js/shapeMask.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/threeViewport.js",
+        "line": 12
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0051",
+      "from_file_path": "portrait-relief-studio/core/portraitImageWorker.js",
+      "to_file_path": "portrait-relief-studio/core/portraitImageEngine.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "portrait-relief-studio/core/portraitImageWorker.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0052",
+      "from_file_path": "portrait-relief-studio/core/portraitImageWorkerClient.js",
+      "to_file_path": "portrait-relief-studio/core/portraitImageEngine.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "portrait-relief-studio/core/portraitImageWorkerClient.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0053",
+      "from_file_path": "portrait-relief-studio/portrait-relief-studio.js",
+      "to_file_path": "portrait-relief-studio/core/portraitImageWorkerClient.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "portrait-relief-studio/portrait-relief-studio.js",
+        "line": 5
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0054",
+      "from_file_path": "portrait-relief-studio/portrait-relief-studio.js",
+      "to_file_path": "portrait-relief-studio/core/portraitProjectStore.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "portrait-relief-studio/portrait-relief-studio.js",
+        "line": 6
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    },
+    {
+      "relationship_id": "DEP-STLG-0055",
+      "from_file_path": "js/laserImageWizard.js",
+      "to_file_path": "js/image/imagePipeline.js",
+      "relationship_type": "static_import",
+      "verification": "source_import_line_reviewed",
+      "evidence": {
+        "source_path": "js/laserImageWizard.js",
+        "line": 1
+      },
+      "last_seen_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1"
+    }
+  ],
+  "notes": "A közvetlen importkapcsolatok részleges, forráskódban ellenőrzött mintája. Nem teljes runtime gráf: HTML script entry pointok, dinamikus importok, CDN/WASM, globális függőségek és CSS/asset hivatkozások külön felmérendők. Az üres vagy hiányzó kapcsolat nem bizonyít függőségmentességet."
 }
