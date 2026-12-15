@@ -54,3 +54,12 @@ A validátor strukturális és konzisztencia-ellenőrzéseket végez, nem helyet
 ## Végleges telepítési irány
 
 A GitHub a fejlesztési időszak repository-forrása. A végleges weboldal és minden runtime kód a saját tárhelyen fut; az éles alkalmazásnak nem kell GitHub API-kapcsolat. A migrációkor a két projekt külön modulhatárokkal és közös belső azonosítókkal integrálható, a repositoryk összeolvasztása nélkül is.
+
+
+## Modulnyilvántartás
+
+A központi `config/module_registry.json` jelenleg 13 modulazonosítót tartalmaz. A dokumentált fő területek: M05–M09, Laser Vector Editor, Laser Image Wizard, Parametric 3D Studio, Portrait Relief Studio, Quality Assessment Engine, Mesh Repair, Shared Platform Services és Mesh Import Workspace.
+
+A `config/file_registry_stl_generators.json` 352 fájlt tart nyilván; ebből 146 kapott bizonyítékkal alátámasztott modul-hozzárendelést. A fennmaradó fájlok besorolása nyitott.
+
+A függőségi és újrafelhasználási nyilvántartás jelenleg részleges: 55 statikus importkapcsolat és 7 közvetlenül igazolt reuse kapcsolat szerepel benne. Ezek nem teljes runtime gráfot jelentenek.
