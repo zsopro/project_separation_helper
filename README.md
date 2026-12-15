@@ -58,8 +58,11 @@ A GitHub a fejlesztési időszak repository-forrása. A végleges weboldal és m
 
 ## Modulnyilvántartás
 
-A központi `config/module_registry.json` jelenleg 13 modulazonosítót tartalmaz. A dokumentált fő területek: M05–M09, Laser Vector Editor, Laser Image Wizard, Parametric 3D Studio, Portrait Relief Studio, Quality Assessment Engine, Mesh Repair, Shared Platform Services és Mesh Import Workspace.
+A központi `config/module_registry.json` jelenleg 15 modulazonosítót tartalmaz. A dokumentált fő területek: M05–M09, Laser Vector Editor, Laser Image Wizard, Parametric 3D Studio, Portrait Relief Studio, Quality Assessment Engine, Mesh Repair, Shared Platform Services és Mesh Import Workspace.
 
-A `config/file_registry_stl_generators.json` 352 fájlt tart nyilván; ebből 146 kapott bizonyítékkal alátámasztott modul-hozzárendelést. A fennmaradó fájlok besorolása nyitott.
+A `config/file_registry_stl_generators.json` 352 fájlt tart nyilván; ebből 208 kapott bizonyítékkal alátámasztott modul-hozzárendelést. A fennmaradó fájlok besorolása nyitott.
 
-A függőségi és újrafelhasználási nyilvántartás jelenleg részleges: 55 statikus importkapcsolat és 7 közvetlenül igazolt reuse kapcsolat szerepel benne. Ezek nem teljes runtime gráfot jelentenek.
+A függőségi és újrafelhasználási nyilvántartás jelenleg részleges: 90 statikus importkapcsolat és 12 közvetlenül igazolt reuse kapcsolat szerepel benne. Ezek nem teljes runtime gráfot jelentenek.
+
+
+Kiemelt további modulok: `MOD-STLG-RELIEF-GENERATORS` (Litofán/Dombormű) és `MOD-STLG-KEYCHAIN` (Kulcstartó).
