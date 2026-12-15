@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_scanned_commit": "ef0da63f03cc1e7b4fc18752c119b81ea8f0b3f1",
+  "last_scanned_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
   "scan_status": "partial_verified_reuse_scan",
   "relationships": [
     {
@@ -109,7 +109,74 @@
         "portrait-relief-studio/core/portraitImageWorker.js:1",
         "portrait-relief-studio/core/portraitImageWorkerClient.js:1"
       ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0008",
+      "provider_file": "js/editorHistory.js",
+      "consumer_files": [
+        "js/keychain.js"
+      ],
+      "reuse_kind": "shared_editor_history_service",
+      "verification": "direct_static_import_or_file_map",
+      "evidence": [
+        "fajlterkep.md: keychain and lito&dombor share EditorHistory",
+        "js/keychain.js:6"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0009",
+      "provider_file": "js/exportManagerUI.js",
+      "consumer_files": [
+        "js/keychain.js",
+        "js/parametric3d/studioBootstrap.js"
+      ],
+      "reuse_kind": "shared_export_manager_ui",
+      "verification": "direct_static_import_or_file_map",
+      "evidence": [
+        "js/keychain.js:12",
+        "js/parametric3d/studioBootstrap.js:5"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0010",
+      "provider_file": "js/studioAssetAdapters.js",
+      "consumer_files": [
+        "js/keychain.js"
+      ],
+      "reuse_kind": "shared_three_object_to_generic_asset_adapter",
+      "verification": "direct_static_import_or_file_map",
+      "evidence": [
+        "js/keychain.js:10"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0011",
+      "provider_file": "js/fonts/fontCatalog.js",
+      "consumer_files": [
+        "js/fonts/fontPicker.js",
+        "js/keychain.js"
+      ],
+      "reuse_kind": "shared_font_catalog",
+      "verification": "direct_static_import_or_file_map",
+      "evidence": [
+        "js/fonts/fontPicker.js:1",
+        "js/keychain.js:7"
+      ]
+    },
+    {
+      "reuse_id": "REUSE-STLG-0012",
+      "provider_file": "js/i18n.js",
+      "consumer_files": [
+        "js/generators/lithophane/inspector.js",
+        "js/generators/emboss/inspector.js"
+      ],
+      "reuse_kind": "shared_localization_service",
+      "verification": "direct_static_import_or_file_map",
+      "evidence": [
+        "js/generators/lithophane/inspector.js:1",
+        "js/generators/emboss/inspector.js:1"
+      ]
     }
   ],
-  "notes": "Csak közvetlen importtal vagy a fájltérképpel alátámasztott újrafelhasználási kapcsolatok kerültek be. A dokumentált, de még nem bekötött újrafelhasználási lehetőségek külön későbbi státuszt kapjanak."
+  "notes": "A közvetlen importtal vagy fájltérképpel alátámasztott újrafelhasználások. A teljes appShell importháló és a Kulcstartó szolgáltatáskapcsolatai is bekerültek; további oldalak és HTML entrypointok még vizsgálandók."
 }
