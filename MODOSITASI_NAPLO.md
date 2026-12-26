@@ -55,3 +55,14 @@
 - A specifikáció rögzíti a geometriai, színalapú és kombinált bontást, az intelligens ecsetet, a többféle kötést, a gép-/anyagfüggő csap- és furatkompenzációt, a kalibrációt, az Exploded View-t, a minőségellenőrzést és a slicer-/nyomtatási elfogadást.
 - A forráskód-implementáció nem kezdődött el; a státusz szándékosan tervezési/specifikációs.
 - A tervezett forrásfájlok nem kerültek tévesen implementáltként vagy verifiedként a központi fájlregiszterbe.
+
+
+## 2026-12-26 – Modellbontó F0 feltárás és architekturális döntés
+
+- A zsopro/stl_generators feature/multicolor-3mf ágán rögzítve az ADR-0001: külön geometriai és színalapú munkamód, közös Model Splitting Core.
+- A felhasználó a feladat célja alapján választ munkamódot; nincs külön előzetes bontástípus-beállítás.
+- A közös eszköztár mindkét módban elérhető: intelligens ecset, régiónövesztés, manuális kijelölés/vágás, alkatrészkezelés, illesztések, kalibráció, Exploded View, validáció és export.
+- Statikus forrásaudit igazolta a Generic Asset v1, importadapterek, ThreeViewport, IMR/QAE, Manufacturing Workflow, generikus STL/3MF export és Assembly Contract v2 meglétét.
+- Rögzített kockázatok: import adapter attribútumvesztése (vertex color/UV/normál), Assembly forrás-egység és Generic Asset mm eltérése, QAE baseline lefedettségi korlátai, viewer picking/brush API további auditja.
+- A modulregiszter státusza f0_discovery_in_progress; a tényleges algoritmus-implementáció nem kezdődött el.
+- F0 lezárásához még futtatott tesztek, videóalapú követelményellenőrzés, jogtiszta fixture-ek és a nyitott adapter-/egységszerződések validálása szükséges.
