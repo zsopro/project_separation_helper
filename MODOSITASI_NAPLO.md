@@ -98,3 +98,10 @@
 - Illesztésméret-tervezés, külön male/female clearance számítás, lineáris kalibráció, exploded transzform és topológiai előellenőrzés bekötve.
 - Dedikált core CI és böngészős elfogadási tesztek hozzáadva. A CI első futása két tesztet hibásnak talált (intersect elágazás, anyaghatár a geometriai ecsettesztben); mindkettő javítva, új futás ellenőrzés alatt.
 - A síkvágás jelenleg nyitott felületet ad; cap triangulation hiányában az eredmény nem exportálható gyártásra. A lokális falvastagság, UV-textúra szegmentáció, kötésgeometria, ütközésvizsgálat, tartós gép-/anyagprofil és valós nyomtatási elfogadás továbbra is nyitott.
+
+
+## 2026-12-26 – Modellbontó validációs frissítés
+
+- A külön modellbontó browser acceptance workflow elindult és zöld eredményt adott a 7a85da0 commiton: a két külön munkamód, modellimport, régiójavaslat és kijelölhető alkatrész UI-folyamat böngészőben lefutott.
+- A core CI korábbi teljes futása 21/21 tesztet sikeresen teljesített; ezt követően további vertex-color seam, ecsetsugár és nagyobb hálós tesztek kerültek be, ezek legfrissebb CI-ellenőrzése még folyamatban/queue állapotú.
+- A teljes M14 böngészős suite egy korábbi futásában a modellbontótól független M13 Loft állomásprofil-érték teszt bukott el; ezt a modellbontó saját zöld browser acceptance eredményétől elkülönítve kell kezelni.
