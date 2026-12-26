@@ -76,3 +76,13 @@
 - Three.js adapter: vertex attribútumok, többanyagú group-hozzárendelések, normálok helyes világtranszformációja.
 - Új regressziós tesztek hozzáadva; a célzott mesh-import adapter tesztfájl GitHub Actions futása sikeres.
 - F0 nem zárható le: a teljes 3D/npm tesztfolyamat és a MAIS validáció hibát jelez; viewer picking/brush, első osztályú assembly adapter, fixture round-trip és videó-alapú követelményjegyzék még hiányzik.
+
+
+## 2026-12-26 – Modellbontó F0 adapterrefaktor és kijelölési szerződés
+
+- A generikus import/Three.js adapterek külön js/genericAssetAdapters.js modulba kerültek; nincs statikus függőségük a generátor Studio Core-tól vagy annak Three.js buildláncától.
+- A js/studioAssetAdapters.js a generátor-specifikus adaptert tartja meg, és kompatibilitási re-exportot ad. Az importWorkspace közvetlenül a független generikus adaptert használja.
+- PBR baseColor tömbök egységes #RRGGBB színmezővé normalizálódnak, opacity/metallic/roughness metaadatok megtartásával.
+- A ThreeViewport forrásaudit nem talált raycaster/face-picking/brush API-t; a komponensszintű MAIS Selection nem helyettesíti a face-szintű régiókijelölést.
+- Elkészült a közös picking, intelligens ecset és régiónövesztés F3 szerződése.
+- A korábbi CI-hiba gyökéroka: a generikus adaptertesztek szükségtelenül behúzták a studioCore -> solidGeometryBuilder -> three függőséget. A függőségi határ szétválasztva; az új teljes CI-futások eredménye még várat magára.
