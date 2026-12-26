@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "c2e38ff374e99182fcc74f9f5d80c8dbe19cf61e",
+  "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
   "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
   "modules": [
     {
@@ -161,7 +161,7 @@
         "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
         "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md"
       ],
-      "notes": "Két külön katalógusmunkamód (geometriai/színalapú) egy közös munkafelületre vezet, mindkettő aktív href. Elkészült a Three.js-független algoritmusmag: topológia/komponensek, geometriai és material/vertex-color régiók, region growing, manuális kijelölés, submesh extraction, vágásisík-klippelés (nyitott cap nélküli eredmény), kötésterv, lineáris kalibráció, exploded transzform, assembly manifest és gyárthatósági előellenőrzés. Közös controller Undo/Redo-val; ThreeViewport face picking és kijelölési overlay; külön STL/3MF alkatrészexport, nyitott/non-manifold hálók exportblokkolásával. Dedikált CI és 2 regressziós tesztfájl. A teljes CI korábbi első futása két teszthibát jelzett; javítva, új validációk futásra várnak. Még hiányzik: vágófelület-zárás, textúra-UV szegmentáció, lokális falvastagság, kötésgeometria generálás, ütközésvizsgálat, tartós printer/material profil, worker-alapú nagy mesh feldolgozás és böngészős/valós nyomtatási elfogadás."
+      "notes": "Két külön katalógusmunkamód (geometriai/színalapú) egy közös munkafelületre vezet, mindkettő aktív href. Elkészült a Three.js-független algoritmusmag: topológia/komponensek, geometriai és material/vertex-color régiók, region growing, manuális kijelölés, submesh extraction, vágásisík-klippelés (nyitott cap nélküli eredmény), kötésterv, lineáris kalibráció, exploded transzform, assembly manifest és gyárthatósági előellenőrzés. Közös controller Undo/Redo-val; ThreeViewport face picking és kijelölési overlay; külön STL/3MF alkatrészexport, nyitott/non-manifold hálók exportblokkolásával. Dedikált CI és 2 regressziós tesztfájl. A teljes CI korábbi első futása két teszthibát jelzett; javítva, új validációk futásra várnak. Még hiányzik: vágófelület-zárás, textúra-UV szegmentáció, lokális falvastagság, kötésgeometria generálás, ütközésvizsgálat, tartós printer/material profil, worker-alapú nagy mesh feldolgozás és böngészős/valós nyomtatási elfogadás. A felhasználói munkafelület is létrejött: geometriai és színalapú külön menübelépés közös model-splitting-studio.html oldalra, import, raycast face-picking/overlay, brush, régiójavaslat, manuális alkatrész, sík menti háromszög-klippelés (cap nélkül), exploded view, külön STL/3MF alkatrészletöltés és nyitott/non-manifold exportvédelem. Browser acceptance spec hozzáadva. Az aktuális CI futások még nem zárultak le; a korábbi első core CI futás 2 hibát jelzett, javítva, új futás eredményére várunk."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
