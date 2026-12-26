@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "33787029916ffa361ddb99086f45e7193e910331",
+  "last_seen_commit": "c2e38ff374e99182fcc74f9f5d80c8dbe19cf61e",
   "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
   "modules": [
     {
@@ -161,7 +161,7 @@
         "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
         "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md"
       ],
-      "notes": "Két külön felhasználói munkamód, közös Model Splitting Core. F0 forrásaudit és adapterrefaktor: framework-independent js/genericAssetAdapters.js (nincs generátor/Three.js importfüggőség); studioAssetAdapters csak generátor-specifikus, kompatibilis re-export; importWorkspace az új generikus adaptert használja. Import attribútumok, szín- és anyagindexek, PBR baseColor, textúra/assembly metaadatok megőrzése; egységkonverzió mm-re, ismeretlen egység figyelmeztetéssel; Three.js normáltranszform és material group. Két külön menüentry a Háló kategóriában. Picking/brush szerződés dokumentálva. Célzott import tesztek hozzáadva; MAIS/3D CI korábban Three.js hiány miatt elbukott, az adapterfüggőség szétválasztva, új CI-validáció folyamatban. F0 nyitott: sikeres CI, viewer pick/brush audit és fixture round-trip, assembly adapter, videó-követelmények."
+      "notes": "Két külön felhasználói munkamód, közös Model Splitting Core. F0 forrásaudit és adapterrefaktor: framework-independent js/genericAssetAdapters.js (nincs generátor/Three.js importfüggőség); studioAssetAdapters csak generátor-specifikus, kompatibilis re-export; importWorkspace az új generikus adaptert használja. Import attribútumok, szín- és anyagindexek, PBR baseColor, textúra/assembly metaadatok megőrzése; egységkonverzió mm-re, ismeretlen egység figyelmeztetéssel; Three.js normáltranszform és material group. Két külön menüentry a Háló kategóriában. Picking/brush szerződés dokumentálva. Célzott import tesztek hozzáadva; MAIS/3D CI korábban Three.js hiány miatt elbukott, az adapterfüggőség szétválasztva, új CI-validáció folyamatban. F0 nyitott: sikeres CI, viewer pick/brush audit és fixture round-trip, assembly adapter, videó-követelmények. A generikus adapterek külön js/genericAssetAdapters.js modulba kerültek; a korábbi CI Three.js-függőségi hibájának javítása után az új CI-validáció még futásra vár."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
