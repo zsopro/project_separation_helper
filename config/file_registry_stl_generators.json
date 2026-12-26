@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+  "last_seen_commit": "094144b0ed5fd3088fb907be5fd81c91e2b7cc66",
   "generated_from": "GitHub recursive tree API",
   "generated_at": "2026-12-15",
   "expected_file_count": 366,
@@ -6958,7 +6958,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio.html",
-      "git_blob_sha": "b8bbe23457368e584dfa8b23725dbea1b2c5ff16",
+      "git_blob_sha": "c59cd8bdad0be35850dbdda1c23d6bf88788dbcd",
       "git_mode": "100644",
       "file_type": "html",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6968,7 +6968,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "094144b0ed5fd3088fb907be5fd81c91e2b7cc66",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
