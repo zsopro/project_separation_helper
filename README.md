@@ -58,7 +58,7 @@ A GitHub a fejlesztési időszak repository-forrása. A végleges weboldal és m
 
 ## Modulnyilvántartás
 
-A központi `config/module_registry.json` jelenleg 15 modulazonosítót tartalmaz. A dokumentált fő területek: M05–M09, Laser Vector Editor, Laser Image Wizard, Parametric 3D Studio, Portrait Relief Studio, Quality Assessment Engine, Mesh Repair, Shared Platform Services és Mesh Import Workspace.
+A központi `config/module_registry.json` jelenleg 16 modulazonosítót tartalmaz. A dokumentált fő területek: M05–M09, Laser Vector Editor, Laser Image Wizard, Parametric 3D Studio, Portrait Relief Studio, Quality Assessment Engine, Mesh Repair, Shared Platform Services és Mesh Import Workspace.
 
 A `config/file_registry_stl_generators.json` 352 fájlt tart nyilván; ebből 208 kapott bizonyítékkal alátámasztott modul-hozzárendelést. A fennmaradó fájlok besorolása nyitott.
 
@@ -69,4 +69,4 @@ Kiemelt további modulok: `MOD-STLG-RELIEF-GENERATORS` (Litofán/Dombormű) és 
 
 
 
-A 2026-12-26-i bővítésben a `MOD-STLG-MODEL-SPLITTING` modul bekerült a központi modulregiszterbe specifikációs státusszal. Részletes leírása a `zsopro/stl_generators` repository `feature/multicolor-3mf` ágán a `model-splitting-studio/` könyvtárban található. A modul még nem implementált; fájlbesorolás csak források létrejötte és ellenőrzése után történik.
+A 2026-12-26-i F0-feltárás során a MOD-STLG-MODEL-SPLITTING modul státusza f0_discovery_in_progress értékre változott. A statikus forrásaudit rögzítette a meglévő Generic Asset, import/export, viewer, QAE, manufacturing és assembly kapcsolódásokat, valamint a nyitott integrációs kockázatokat. A bontó funkciók implementációja még nem kezdődött el. Részletes leírása a `zsopro/stl_generators` repository `feature/multicolor-3mf` ágán a `model-splitting-studio/` könyvtárban található. A modul még nem implementált; fájlbesorolás csak források létrejötte és ellenőrzése után történik.
