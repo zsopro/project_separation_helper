@@ -6998,7 +6998,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "js/genericAssetAdapters.js",
-      "git_blob_sha": "62de17065179a2f993db18bf269d43604c9c8ab8",
+      "git_blob_sha": "42855880f18eede537f350bea835768ca66fec1d",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7008,7 +7008,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "last_seen_commit": "36bd86838eabced71a2f8256dc0dc088a6d4a73e",
       "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
