@@ -86,3 +86,15 @@
 - A ThreeViewport forrásaudit nem talált raycaster/face-picking/brush API-t; a komponensszintű MAIS Selection nem helyettesíti a face-szintű régiókijelölést.
 - Elkészült a közös picking, intelligens ecset és régiónövesztés F3 szerződése.
 - A korábbi CI-hiba gyökéroka: a generikus adaptertesztek szükségtelenül behúzták a studioCore -> solidGeometryBuilder -> three függőséget. A függőségi határ szétválasztva; az új teljes CI-futások eredménye még várat magára.
+
+
+## 2026-12-26 – Modellbontó F0–F12 algoritmusmag és munkafelület
+
+- Implementált determinisztikus Model Splitting Core: topológia/komponensek, határélek, normálalapú régiók, material ID és vertex-color szegmentáció, region growing, kézi kijelölési műveletek, submesh extraction, vágásisík-jelöltek és tényleges triangle clipping.
+- Közös ModelSplittingController geometry/color/combined/manual módokkal, Undo/Redo-val, ecsettel, split plan-nel és assembly manifest validálással.
+- ThreeViewport face-picking és nem destruktív kijelölési overlay.
+- Új közös munkafelület; a két Háló-kategóriás menübejegyzés külön mode queryvel ugyanazt a felületet nyitja.
+- Alkatrészek külön STL/3MF exportja bekötve; nyitott vagy nem-manifold alkatrészek exportja blokkolva.
+- Illesztésméret-tervezés, külön male/female clearance számítás, lineáris kalibráció, exploded transzform és topológiai előellenőrzés bekötve.
+- Dedikált core CI és böngészős elfogadási tesztek hozzáadva. A CI első futása két tesztet hibásnak talált (intersect elágazás, anyaghatár a geometriai ecsettesztben); mindkettő javítva, új futás ellenőrzés alatt.
+- A síkvágás jelenleg nyitott felületet ad; cap triangulation hiányában az eredmény nem exportálható gyártásra. A lokális falvastagság, UV-textúra szegmentáció, kötésgeometria, ütközésvizsgálat, tartós gép-/anyagprofil és valós nyomtatási elfogadás továbbra is nyitott.
