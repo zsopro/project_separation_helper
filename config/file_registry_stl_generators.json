@@ -5,11 +5,11 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "fbe54412483635376369cc566f5aa0e7989d5930",
+  "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
   "generated_from": "GitHub recursive tree API",
   "generated_at": "2026-12-15",
-  "expected_file_count": 364,
-  "indexed_file_count": 364,
+  "expected_file_count": 366,
+  "indexed_file_count": 366,
   "classification_policy": "Fájltérképben név szerint felsorolt vagy közvetlen forrásimporttal igazolt fájlok kaphatnak module_id-t. Az eredeti projekt (origin_project_id) és a fájl eredete külön git-történeti vizsgálatig null/needs_review marad.",
   "files": [
     {
@@ -6918,7 +6918,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio/core/modelSplittingCore.js",
-      "git_blob_sha": "387a9577f72da2b7ebbb4334f20fe3952e89fbb5",
+      "git_blob_sha": "0c14ddfe5b6989afeb45a0359e462bdb50e05fa4",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6928,8 +6928,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "d4e0f3e8f9f98336e1896c2f6a88b67aed4ba213",
-      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
       "file_id": "FILE-STLG-000354",
@@ -6948,8 +6948,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
-      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
       "file_id": "FILE-STLG-000355",
@@ -6968,8 +6968,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "d4e0f3e8f9f98336e1896c2f6a88b67aed4ba213",
-      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
       "file_id": "FILE-STLG-000356",
@@ -6978,7 +6978,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio.js",
-      "git_blob_sha": "2e49cbd589d486833104a7f293a11d068d907aa1",
+      "git_blob_sha": "f25c71b07781bb8d86f1821ff0e4a143b7fc5138",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6988,8 +6988,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "d4e0f3e8f9f98336e1896c2f6a88b67aed4ba213",
-      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
       "file_id": "FILE-STLG-000357",
@@ -7018,7 +7018,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "tests/model-splitting-core.test.js",
-      "git_blob_sha": "666db3473ce5488254ea8b3ef985c7b8c9083b71",
+      "git_blob_sha": "07c1d336f7a93dbcfcf1e4cb7c510ab6ed6e9fd7",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7028,8 +7028,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "d4e0f3e8f9f98336e1896c2f6a88b67aed4ba213",
-      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
       "file_id": "FILE-STLG-000359",
@@ -7048,8 +7048,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
-      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
       "file_id": "FILE-STLG-000360",
@@ -7138,7 +7138,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
-      "git_blob_sha": "1e8da41ad828121f9aebb3bd235e3d0963bac0d7",
+      "git_blob_sha": "b8cad04bf77d3701bfa6b3827b6506f05ddf5095",
       "git_mode": "100644",
       "file_type": "md",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7148,8 +7148,48 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "fbe54412483635376369cc566f5aa0e7989d5930",
-      "classification_evidence": "Az F0–F12 fejlesztési fázisok, tesztkapuk és kiadási blokkolók állapotdokumentuma."
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
+    },
+    {
+      "file_id": "FILE-STLG-000374",
+      "repository_project_id": "stl_generators",
+      "identity_project_id": "PRJ-STLG",
+      "repository": "zsopro/stl_generators",
+      "branch": "feature/multicolor-3mf",
+      "path": "model-splitting-studio/README.md",
+      "git_blob_sha": "aa4b9a07ebda360c8081ea5f31de599203c3ceda",
+      "git_mode": "100644",
+      "file_type": "md",
+      "module_id": "MOD-STLG-MODEL-SPLITTING",
+      "origin_project_id": null,
+      "origin_status": "needs_review",
+      "module_status": "needs_review",
+      "reuse_status": "not_assessed",
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
+    },
+    {
+      "file_id": "FILE-STLG-000374",
+      "repository_project_id": "stl_generators",
+      "identity_project_id": "PRJ-STLG",
+      "repository": "zsopro/stl_generators",
+      "branch": "feature/multicolor-3mf",
+      "path": "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md",
+      "git_blob_sha": "250a0b5cca6e4a9082abb1378e73d545223d0716",
+      "git_mode": "100644",
+      "file_type": "md",
+      "module_id": "MOD-STLG-MODEL-SPLITTING",
+      "origin_project_id": null,
+      "origin_status": "needs_review",
+      "module_status": "needs_review",
+      "reuse_status": "not_assessed",
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     }
   ]
 }
