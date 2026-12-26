@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "094144b0ed5fd3088fb907be5fd81c91e2b7cc66",
+  "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
   "generated_from": "GitHub recursive tree API",
   "generated_at": "2026-12-15",
   "expected_file_count": 366,
@@ -6928,7 +6928,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
@@ -6958,7 +6958,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio.html",
-      "git_blob_sha": "c59cd8bdad0be35850dbdda1c23d6bf88788dbcd",
+      "git_blob_sha": "01e0906fa4e6018b36f86fa8e0d1d069f7f1d357",
       "git_mode": "100644",
       "file_type": "html",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6968,7 +6968,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "094144b0ed5fd3088fb907be5fd81c91e2b7cc66",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
@@ -6988,7 +6988,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
@@ -7018,7 +7018,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "tests/model-splitting-core.test.js",
-      "git_blob_sha": "07c1d336f7a93dbcfcf1e4cb7c510ab6ed6e9fd7",
+      "git_blob_sha": "30528767da02ddc8198ad6335ac28f8aeae4a30b",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7028,7 +7028,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
@@ -7138,7 +7138,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
-      "git_blob_sha": "b8cad04bf77d3701bfa6b3827b6506f05ddf5095",
+      "git_blob_sha": "2bea2d9f7ad160a9067fc4a245db6c7c624071ac",
       "git_mode": "100644",
       "file_type": "md",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7148,7 +7148,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
@@ -7158,7 +7158,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio/README.md",
-      "git_blob_sha": "aa4b9a07ebda360c8081ea5f31de599203c3ceda",
+      "git_blob_sha": "f8dac4e1d43f262305a552fd400b456749e014de",
       "git_mode": "100644",
       "file_type": "md",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7168,7 +7168,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     },
     {
@@ -7188,7 +7188,7 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "e95b929e16beab5cfb0d99fa3337bec07d295454",
+      "last_seen_commit": "b72a9c9c6ac3c694f299b203cd678e4cb68f49c5",
       "classification_evidence": "Modellbontó implementáció, zárt vágás, integrált csap/furat, UI, regressziós teszt vagy dokumentáció."
     }
   ]
