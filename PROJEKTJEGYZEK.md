@@ -15,3 +15,9 @@ Utolsó élő ellenőrzés: 2026-12-15
 - A branch státuszát minden írás előtt élőben újra ellenőrizni kell.
 - A hasonló fájlnevek nem bizonyítanak közös eredetet vagy újrafelhasználást.
 - A központi repository nem tartalmazza a kezelt projektek alkalmazáskódját.
+
+
+
+## 2026-12-26 – STL Generators új modul
+
+A `PRJ-STLG` projekten belül specifikációs státusszal rögzítve a `MOD-STLG-MODEL-SPLITTING` – Modellbontó és összeállító stúdió. Fejlesztési repository: `zsopro/stl_generators`, branch: `feature/multicolor-3mf`. A részletes specifikáció, F0–F12 fejlesztési szakaszok és tervezett fájlkapcsolatok a `model-splitting-studio/` könyvtárban találhatók. Nem külön repository és nem új főmenü; a Háló és nyomtatás-előkészítés kategóriába kerül.
