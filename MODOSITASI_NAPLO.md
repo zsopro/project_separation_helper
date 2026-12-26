@@ -66,3 +66,13 @@
 - Rögzített kockázatok: import adapter attribútumvesztése (vertex color/UV/normál), Assembly forrás-egység és Generic Asset mm eltérése, QAE baseline lefedettségi korlátai, viewer picking/brush API további auditja.
 - A modulregiszter státusza f0_discovery_in_progress; a tényleges algoritmus-implementáció nem kezdődött el.
 - F0 lezárásához még futtatott tesztek, videóalapú követelményellenőrzés, jogtiszta fixture-ek és a nyitott adapter-/egységszerződések validálása szükséges.
+
+
+## 2026-12-26 – Modellbontó F0 folytatás
+
+- Két külön menü-munkamód elhelyezve a stl_generators data/toolDirectory.json Háló kategóriájában; a meglévő item ID-k kompatibilitási okból megmaradtak.
+- Generic Asset import adapter: normál, UV, csúcsszín, anyagindex, textúra- és assembly forrás-metaadatok megőrzése.
+- Forrásegység normalizálás mm-re; ismeretlen egység explicit figyelmeztetéssel.
+- Three.js adapter: vertex attribútumok, többanyagú group-hozzárendelések, normálok helyes világtranszformációja.
+- Új regressziós tesztek hozzáadva; a célzott mesh-import adapter tesztfájl GitHub Actions futása sikeres.
+- F0 nem zárható le: a teljes 3D/npm tesztfolyamat és a MAIS validáció hibát jelez; viewer picking/brush, első osztályú assembly adapter, fixture round-trip és videó-alapú követelményjegyzék még hiányzik.
