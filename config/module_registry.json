@@ -155,13 +155,13 @@
     {
       "module_id": "MOD-STLG-MODEL-SPLITTING",
       "name": "Modellbontó és összeállító stúdió",
-      "status": "f0_discovery_in_progress",
+      "status": "f0_f12_core_implementation_in_progress",
       "source_documents": [
         "model-splitting-studio/README.md",
         "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
         "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md"
       ],
-      "notes": "Két külön felhasználói munkamód, közös Model Splitting Core. F0 forrásaudit és adapterrefaktor: framework-independent js/genericAssetAdapters.js (nincs generátor/Three.js importfüggőség); studioAssetAdapters csak generátor-specifikus, kompatibilis re-export; importWorkspace az új generikus adaptert használja. Import attribútumok, szín- és anyagindexek, PBR baseColor, textúra/assembly metaadatok megőrzése; egységkonverzió mm-re, ismeretlen egység figyelmeztetéssel; Three.js normáltranszform és material group. Két külön menüentry a Háló kategóriában. Picking/brush szerződés dokumentálva. Célzott import tesztek hozzáadva; MAIS/3D CI korábban Three.js hiány miatt elbukott, az adapterfüggőség szétválasztva, új CI-validáció folyamatban. F0 nyitott: sikeres CI, viewer pick/brush audit és fixture round-trip, assembly adapter, videó-követelmények. A generikus adapterek külön js/genericAssetAdapters.js modulba kerültek; a korábbi CI Three.js-függőségi hibájának javítása után az új CI-validáció még futásra vár."
+      "notes": "Két külön katalógusmunkamód (geometriai/színalapú) egy közös munkafelületre vezet, mindkettő aktív href. Elkészült a Three.js-független algoritmusmag: topológia/komponensek, geometriai és material/vertex-color régiók, region growing, manuális kijelölés, submesh extraction, vágásisík-klippelés (nyitott cap nélküli eredmény), kötésterv, lineáris kalibráció, exploded transzform, assembly manifest és gyárthatósági előellenőrzés. Közös controller Undo/Redo-val; ThreeViewport face picking és kijelölési overlay; külön STL/3MF alkatrészexport, nyitott/non-manifold hálók exportblokkolásával. Dedikált CI és 2 regressziós tesztfájl. A teljes CI korábbi első futása két teszthibát jelzett; javítva, új validációk futásra várnak. Még hiányzik: vágófelület-zárás, textúra-UV szegmentáció, lokális falvastagság, kötésgeometria generálás, ütközésvizsgálat, tartós printer/material profil, worker-alapú nagy mesh feldolgozás és böngészős/valós nyomtatási elfogadás."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
