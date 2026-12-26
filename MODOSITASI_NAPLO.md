@@ -42,3 +42,16 @@
 - A statikus importgráf 90 közvetlen kapcsolatot, az újrafelhasználási nyilvántartás 12 bizonyított kapcsolatot tartalmaz.
 - 208 fájl kapott dokumentált vagy importtal igazolt modul-hozzárendelést; 144 fájl továbbra is felülvizsgálatra vár.
 - A fájltérkép kiegészült a generátormodulok és a Kulcstartó felelősségi határaival.
+
+
+
+## 2026-12-26 – Modellbontó és összeállító modul regisztrálása
+
+- A `zsopro/stl_generators` aktív `feature/multicolor-3mf` ágán létrejött a `model-splitting-studio/` dokumentációs könyvtár.
+- Létrejött a termék-/architektúraspecifikáció, az F0–F12 fejlesztési szakaszterv és a fájl-/kapcsolattérkép.
+- A fő projektleírás, a 3D nyomtatási állapotdokumentum, a további fejlesztési terv, a README és a gyökér fájltérkép hivatkozik az új modulra.
+- A központi modulregiszterben új azonosító: `MOD-STLG-MODEL-SPLITTING`, státusz: `specified_not_started`.
+- A menühely: Háló és nyomtatás-előkészítés → Modellbontó és összeállító; új főmenü nem készül.
+- A specifikáció rögzíti a geometriai, színalapú és kombinált bontást, az intelligens ecsetet, a többféle kötést, a gép-/anyagfüggő csap- és furatkompenzációt, a kalibrációt, az Exploded View-t, a minőségellenőrzést és a slicer-/nyomtatási elfogadást.
+- A forráskód-implementáció nem kezdődött el; a státusz szándékosan tervezési/specifikációs.
+- A tervezett forrásfájlok nem kerültek tévesen implementáltként vagy verifiedként a központi fájlregiszterbe.
