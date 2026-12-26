@@ -151,6 +151,17 @@
         "tests/font-system.test.js"
       ],
       "notes": "Önálló kulcstartó szerkesztő, közös font katalógussal/geometry modullal és közös asset/export szolgáltatásokkal."
+    },
+    {
+      "module_id": "MOD-STLG-MODEL-SPLITTING",
+      "name": "Modellbontó és összeállító stúdió",
+      "status": "specified_not_started",
+      "source_documents": [
+        "model-splitting-studio/README.md",
+        "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
+        "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md"
+      ],
+      "notes": "Önálló, specifikációs modul a Háló és nyomtatás-előkészítés kategóriában. Geometriai, színalapú és kombinált bontás; manuális ecset/vágás; többféle illesztés; gép-/anyagfüggő hézagkalibráció; assembly és Exploded View. A tervezett forrásfájlok még nem implementáltak."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
@@ -158,6 +169,7 @@
     "total_files": 352,
     "classified_files": 208,
     "unclassified_files": 144,
-    "rule": "Only files explicitly named in the maintained file maps or directly verified by source imports are assigned. origin_project_id remains null pending provenance review."
+    "rule": "Only files explicitly named in the maintained file maps or directly verified by source imports are assigned. origin_project_id remains null pending provenance review.",
+    "module_count": 16
   }
 }
