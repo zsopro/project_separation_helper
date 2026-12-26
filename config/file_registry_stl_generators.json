@@ -5,11 +5,11 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
+  "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
   "generated_from": "GitHub recursive tree API",
   "generated_at": "2026-12-15",
-  "expected_file_count": 362,
-  "indexed_file_count": 362,
+  "expected_file_count": 363,
+  "indexed_file_count": 363,
   "classification_policy": "Fájltérképben név szerint felsorolt vagy közvetlen forrásimporttal igazolt fájlok kaphatnak module_id-t. Az eredeti projekt (origin_project_id) és a fájl eredete külön git-történeti vizsgálatig null/needs_review marad.",
   "files": [
     {
@@ -646,8 +646,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000034",
@@ -4126,8 +4126,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000211",
@@ -4165,8 +4165,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000213",
@@ -5020,8 +5020,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000256",
@@ -6918,7 +6918,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio/core/modelSplittingCore.js",
-      "git_blob_sha": "1e930053c43e63f96a8d539b86ddd01f3ee575dc",
+      "git_blob_sha": "90429215ba7495dade34618f066d4fd40875358b",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6928,8 +6928,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000354",
@@ -6948,8 +6948,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000355",
@@ -6958,7 +6958,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio.html",
-      "git_blob_sha": "250df7288cfbf5148285e9a2b95594ad56744969",
+      "git_blob_sha": "b8bbe23457368e584dfa8b23725dbea1b2c5ff16",
       "git_mode": "100644",
       "file_type": "html",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6968,8 +6968,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000356",
@@ -6978,7 +6978,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "model-splitting-studio.js",
-      "git_blob_sha": "dc7dc3222c56d37d8cd4797d07bf543a528bb43a",
+      "git_blob_sha": "9968db30dc470bffe2e9df5555ca1855cc8c387e",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -6988,8 +6988,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000357",
@@ -7008,8 +7008,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000358",
@@ -7018,7 +7018,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "tests/model-splitting-core.test.js",
-      "git_blob_sha": "1f6c9b7245b661b58f4e7b9c6a7879549ee30efd",
+      "git_blob_sha": "7ea3443b69bc92e7c72424b764db5a00b8afa413",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7028,8 +7028,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000359",
@@ -7038,7 +7038,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "tests/model-splitting-controller.test.js",
-      "git_blob_sha": "f3e1b650a45ecd76dc4bfde4b0f2ce9046b2bf6e",
+      "git_blob_sha": "46c06a2bce480bfb2360fbaccb65de6f41285c29",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7048,8 +7048,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000360",
@@ -7058,7 +7058,7 @@
       "repository": "zsopro/stl_generators",
       "branch": "feature/multicolor-3mf",
       "path": "tests/browser/model-splitting-acceptance.spec.js",
-      "git_blob_sha": "6ab612f554d44d21bd318e9a8e39b47701b1b793",
+      "git_blob_sha": "7f196bc428220ed304989c5ba5ec5ed23f58b279",
       "git_mode": "100644",
       "file_type": "js",
       "module_id": "MOD-STLG-MODEL-SPLITTING",
@@ -7068,8 +7068,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000361",
@@ -7088,8 +7088,8 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     },
     {
       "file_id": "FILE-STLG-000362",
@@ -7108,8 +7108,28 @@
       "reuse_status": "not_assessed",
       "inventory_status": "classified",
       "classification_source": "file_map_or_source_import",
-      "last_seen_commit": "67a0fd77c38a528d38b072ebbc4f5b5c6af1d508",
-      "classification_evidence": "A modellbontó és összeállító modul új munkafelületének, algoritmusmagjának, adapterének vagy tesztjeinek része."
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
+    },
+    {
+      "file_id": "FILE-STLG-000363",
+      "repository_project_id": "stl_generators",
+      "identity_project_id": "PRJ-STLG",
+      "repository": "zsopro/stl_generators",
+      "branch": "feature/multicolor-3mf",
+      "path": ".github/workflows/model-splitting-browser.yml",
+      "git_blob_sha": "9630c40a1c5dd3929205b18b336b03eb9d551e08",
+      "git_mode": "100644",
+      "file_type": "yml",
+      "module_id": "MOD-STLG-MODEL-SPLITTING",
+      "origin_project_id": null,
+      "origin_status": "needs_review",
+      "module_status": "needs_review",
+      "reuse_status": "not_assessed",
+      "inventory_status": "classified",
+      "classification_source": "file_map_or_source_import",
+      "last_seen_commit": "a63f7874ec131c2f624f52255e617c7676e6d691",
+      "classification_evidence": "A modellbontó és összeállító modul algoritmusmagjának, felületének, adapterének vagy tesztjeinek része."
     }
   ]
 }
