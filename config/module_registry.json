@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "d39de5ca174296ce666fbc4d5b7f6f407ce3d150",
+  "last_seen_commit": "5674a01279d5bfdce78ca4596055879ec18d9e20",
   "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
   "modules": [
     {
@@ -161,7 +161,7 @@
         "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
         "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md"
       ],
-      "notes": "Két külön felhasználói munkamód (geometriai és színalapú/AMS-No AMS), közös Model Splitting Core és közös eszköztár. F0 statikus forrásaudit elvégezve; nyitott a videók teljes követelményfeldolgozása, futtatott tesztek, színattribútum-adapter javítás, Assembly v2/mm egységadapter és fixture-validáció. Nincs még bontó implementáció."
+      "notes": "Két külön felhasználói munkamód, közös Model Splitting Core. F0-ban forrásaudit és tényleges adapterjavítások készültek: Generic Asset import attribútum- és színmegőrzés, Three.js attribútum/material group megőrzés és normáltranszform, ismert egységek mm-konverziója, ismeretlen egység figyelmeztetése. A toolDirectory-ben a két bejegyzés a Háló kategóriába került. Célzott mesh-import adapter tesztfájl sikeres; a teljes npm test/MAIS CI jelenleg hibát jelez, diagnosztika folyamatban. Viewer picking/brush és first-class assembly adapter, valós fixture round-trip, videó-követelmények még nyitottak. Bontó UI/algoritmus még nem implementált."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
