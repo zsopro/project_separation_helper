@@ -66,3 +66,7 @@ A függőségi és újrafelhasználási nyilvántartás jelenleg részleges: 90 
 
 
 Kiemelt további modulok: `MOD-STLG-RELIEF-GENERATORS` (Litofán/Dombormű) és `MOD-STLG-KEYCHAIN` (Kulcstartó).
+
+
+
+A 2026-12-26-i bővítésben a `MOD-STLG-MODEL-SPLITTING` modul bekerült a központi modulregiszterbe specifikációs státusszal. Részletes leírása a `zsopro/stl_generators` repository `feature/multicolor-3mf` ágán a `model-splitting-studio/` könyvtárban található. A modul még nem implementált; fájlbesorolás csak források létrejötte és ellenőrzése után történik.
