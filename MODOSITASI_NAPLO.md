@@ -105,3 +105,11 @@
 - A külön modellbontó browser acceptance workflow elindult és zöld eredményt adott a 7a85da0 commiton: a két külön munkamód, modellimport, régiójavaslat és kijelölhető alkatrész UI-folyamat böngészőben lefutott.
 - A core CI korábbi teljes futása 21/21 tesztet sikeresen teljesített; ezt követően további vertex-color seam, ecsetsugár és nagyobb hálós tesztek kerültek be, ezek legfrissebb CI-ellenőrzése még folyamatban/queue állapotú.
 - A teljes M14 böngészős suite egy korábbi futásában a modellbontótól független M13 Loft állomásprofil-érték teszt bukott el; ezt a modellbontó saját zöld browser acceptance eredményétől elkülönítve kell kezelni.
+
+
+## 2026-12-26 – Modellbontó első algoritmikus és böngészős tesztkapu
+
+- A legfrissebb dedikált algoritmusmag-CI sikeres: **26 teszt / 26 sikeres / 0 hiba** (commit: c06a34d508104201e7d85d26eb9ea4e7a0f817b9).
+- A legfrissebb dedikált böngészős elfogadási workflow sikeres (commit: d4e0f3e8f9f98336e1896c2f6a88b67aed4ba213): import, külön geometriai/színalapú mód, régiójavaslat és kijelölés böngészőben ellenőrizve.
+- A csap és furat külön méretkorrekciós mezőt kapott, és a korrekciók regressziós tesztje is a zöld core tesztfutás része.
+- A teljes F0–F12 kiadási kapu továbbra is nyitott a hiányzó térfogati zárás, falvastagság, kötésgeometria és külső gyártási tesztek miatt.
