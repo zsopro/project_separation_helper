@@ -5,7 +5,7 @@
   "identity_project_id": "PRJ-STLG",
   "repository": "zsopro/stl_generators",
   "branch": "feature/multicolor-3mf",
-  "last_seen_commit": "f677f383371752f6117e37d70fe3ff2bde7cf184",
+  "last_seen_commit": "d39de5ca174296ce666fbc4d5b7f6f407ce3d150",
   "classification_policy": "A modulazonosítók a dokumentációban és a fájltérképekben nevesített modulokat rögzítik. Fájl-hozzárendelés csak szemantikai és függőségi vizsgálat után végezhető.",
   "modules": [
     {
@@ -155,13 +155,13 @@
     {
       "module_id": "MOD-STLG-MODEL-SPLITTING",
       "name": "Modellbontó és összeállító stúdió",
-      "status": "specified_not_started",
+      "status": "f0_discovery_in_progress",
       "source_documents": [
         "model-splitting-studio/README.md",
         "model-splitting-studio/FEJLESZTESI_SZAKASZOK.md",
         "model-splitting-studio/FAJLMAP_ES_KAPCSOLATOK.md"
       ],
-      "notes": "Önálló, specifikációs modul a Háló és nyomtatás-előkészítés kategóriában. Geometriai, színalapú és kombinált bontás; manuális ecset/vágás; többféle illesztés; gép-/anyagfüggő hézagkalibráció; assembly és Exploded View. A tervezett forrásfájlok még nem implementáltak."
+      "notes": "Két külön felhasználói munkamód (geometriai és színalapú/AMS-No AMS), közös Model Splitting Core és közös eszköztár. F0 statikus forrásaudit elvégezve; nyitott a videók teljes követelményfeldolgozása, futtatott tesztek, színattribútum-adapter javítás, Assembly v2/mm egységadapter és fixture-validáció. Nincs még bontó implementáció."
     }
   ],
   "classification_method": "explicit_file_map_and_source_import_review",
